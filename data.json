@@ -1,0 +1,3334 @@
+{
+ "meta": {
+  "appName": "Aplikasi Wasit FIBA 5x5 dan 3x3",
+  "categories": [
+   "Permainan",
+   "Lapangan & Peralatan",
+   "Tim & Pemain",
+   "Waktu & Shot Clock",
+   "Violations",
+   "Foul",
+   "Penalti & Free Throw",
+   "Wasit & Table Officials",
+   "Appendix/IRS/Challenge"
+  ],
+  "editions": {
+   "five": {
+    "effective": "Berlaku 1 Oktober 2026",
+    "format": "5x5",
+    "interpretations": "Official Interpretations 2026 v1.0",
+    "name": "FIBA Official Basketball Rules 2026 v1.1"
+   },
+   "three": {
+    "format": "3x3",
+    "interpretations": "Official Interpretations berlaku 1 Januari 2026",
+    "name": "FIBA 3x3 Basketball Rules — full version",
+    "updated": "Diperbarui 12 Desember 2025"
+   }
+  },
+  "lastChecked": {
+   "date": "2026-12-22",
+   "finding": "Tanggal edisi terakhir diverifikasi saat aplikasi dibuat. Belum ada catatan cek tersimpan — periksa edisi terbaru langsung lewat tautan resmi FIBA.",
+   "hasNewer": false,
+   "isFallback": true,
+   "label": "22 Desember 2026",
+   "sourceUrl": null
+  },
+  "sanctionSources": [
+   {
+    "description": null,
+    "title": "FIBA — Official Basketball Rules 2026 Rule Changes (PDF, berlaku 1 Okt 2026), Art. 36–38 & Appendix B",
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-rule-changes-v10a.pdf"
+   },
+   {
+    "description": null,
+    "title": "FIBA 3x3 — Official Interpretations (PDF, berlaku 1 Jan 2026), Art. 36–38 & 41",
+    "url": "https://fiba3x3.basketball/docs/fiba-3x3-basketball-rules-interpretations-yellow-version.pdf"
+   }
+  ],
+  "section": "meta",
+  "sources": [
+   {
+    "description": "Berlaku 1 Oktober 2026 · about.fiba.basketball",
+    "title": "Pengumuman FIBA Official Basketball Rules 2026",
+    "url": "https://about.fiba.basketball/en/regions/europe/news/fiba-official-basketball-rules-2026-to-take-effect-october-1"
+   },
+   {
+    "description": "Official Rules 2026 Rule Changes · assets.fiba.basketball",
+    "title": "Dokumen perubahan aturan 2026 (PDF)",
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-rule-changes-v10a.pdf"
+   },
+   {
+    "description": "Semua dokumen resmi 3x3 · fiba3x3.com",
+    "title": "Dokumen resmi FIBA 3x3",
+    "url": "https://fiba3x3.com/en/documents.html"
+   },
+   {
+    "description": "Aturan resmi 3x3 · fiba3x3.com",
+    "title": "Halaman rules FIBA 3x3",
+    "url": "https://fiba3x3.com/en/rules.html"
+   },
+   {
+    "description": "Official Interpretations, berlaku 1 Januari 2026 · fiba3x3.basketball",
+    "title": "Interpretasi resmi 3x3 2026 (PDF)",
+    "url": "https://fiba3x3.basketball/docs/fiba-3x3-basketball-rules-interpretations-yellow-version.pdf"
+   }
+  ],
+  "totals": {
+   "checklist": 14,
+   "comparisonRows": 15,
+   "quiz": 23,
+   "rules": 90,
+   "rules3x3": 34,
+   "rules5x5": 56,
+   "sanctionRows": 8
+  },
+  "dataVersion": 1,
+  "dataVersionLabel": "Data 2026 v1"
+ },
+ "quiz": [
+  {
+   "answer": 1,
+   "explanation": "Foul taktis menghentikan fast break tanpa keseriusan flagrant = disruptive foul (Art. 37). Istilah unsportsmanlike sudah tidak berlaku di 5x5 sejak 1 Okt 2026.",
+   "format": "5x5",
+   "id": "q1",
+   "options": [
+    "Unsportsmanlike foul",
+    "Disruptive foul — 2 FT + throw-in frontcourt, tidak menghitung ke disqualification",
+    "Flagrant foul — pemain langsung disqualified",
+    "Personal foul biasa, throw-in saja"
+   ],
+   "question": "Fast break 2 lawan 0. Defender yang tertinggal menarik jersey penyerang dari belakang untuk menghentikan serangan, tanpa kontak berbahaya. Keputusan 2026?",
+   "topic": "Disruptive vs Flagrant"
+  },
+  {
+   "answer": 2,
+   "explanation": "Kontak yang melanggar fair play dan lebih serius dari personal/disruptive = flagrant (Art. 38), marking FL.",
+   "format": "5x5",
+   "id": "q2",
+   "options": [
+    "Disruptive foul",
+    "Technical Category 2",
+    "Flagrant foul — menghitung ke game disqualification",
+    "Double foul"
+   ],
+   "question": "Pemain mengayunkan siku keras ke wajah lawan jauh dari bola, bukan permainan basket yang sah. Ini adalah…",
+   "topic": "Disruptive vs Flagrant"
+  },
+  {
+   "answer": 1,
+   "explanation": "Delaying the game adalah contoh Category 2. Penalti tetap 1 FT, tetapi tidak menghitung ke game disqualification.",
+   "format": "5x5",
+   "id": "q3",
+   "options": [
+    "Category 1 — menghitung ke disqualification",
+    "Category 2 — delay/administratif, tidak menghitung",
+    "Bukan foul, cukup peringatan selamanya",
+    "Flagrant foul"
+   ],
+   "question": "Setelah gol lawan, pemain sengaja menyentuh bola untuk menunda throw-in. Technical kategori apa?",
+   "topic": "Technical Cat 1 vs 2"
+  },
+  {
+   "answer": 1,
+   "explanation": "Taunting/provokasi termasuk Category 1 (Art. 36).",
+   "format": "5x5",
+   "id": "q4",
+   "options": [
+    "Category 2",
+    "Category 1 — perilaku serius, menghitung ke disqualification",
+    "Disruptive foul",
+    "Tidak ada sanksi"
+   ],
+   "question": "Pemain mengejek lawan (taunting) setelah dunk. Technical kategori apa?",
+   "topic": "Technical Cat 1 vs 2"
+  },
+  {
+   "answer": 1,
+   "explanation": "1 Cat 1 + 1 flagrant = game disqualification (juga 2 Cat 1 atau 2 flagrant).",
+   "format": "5x5",
+   "id": "q5",
+   "options": [
+    "Tetap bermain, hanya FT",
+    "Game disqualification — keluar sisa pertandingan",
+    "Hanya fouled out bila sudah 5 foul",
+    "Technical tambahan untuk pelatih"
+   ],
+   "question": "Pemain sudah punya 1 Category 1 technical, lalu melakukan flagrant foul. Akibatnya?",
+   "topic": "Game Disqualification"
+  },
+  {
+   "answer": 1,
+   "explanation": "Disruptive tidak pernah memicu game disqualification, tetapi tetap foul pemain + team foul.",
+   "format": "5x5",
+   "id": "q6",
+   "options": [
+    "Ya, otomatis",
+    "Tidak — disruptive tidak menghitung ke disqualification (tetap dihitung ke 5 foul pribadi)",
+    "Ya, bila quarter 4",
+    "Tergantung skor"
+   ],
+   "question": "Pemain melakukan 2 disruptive foul dalam satu pertandingan. Apakah ia disqualified?",
+   "topic": "Game Disqualification"
+  },
+  {
+   "answer": 1,
+   "explanation": "Klarifikasi Art. 15 2026: gerakan berkelanjutan menuju ring dapat sudah termasuk act of shooting.",
+   "format": "5x5",
+   "id": "q7",
+   "options": [
+    "Throw-in saja",
+    "2 free throw (act of shooting sudah dimulai)",
+    "1 free throw",
+    "Technical foul"
+   ],
+   "question": "Penyerang dalam continuous drive sudah memulai gerakan menembak berkelanjutan lalu difoul, bola belum lepas, tembakan gagal. Penalti?",
+   "topic": "Act of Shooting"
+  },
+  {
+   "answer": 1,
+   "explanation": "Klarifikasi 2026 membedakan fumble/kehilangan kontrol dari dribble yang berakhir karena tangkapan penuh.",
+   "format": "5x5",
+   "id": "q8",
+   "options": [
+    "Double dribble otomatis",
+    "Belum tentu violation — nilai apakah kontrol penuh pernah terjadi (Art. 24, 2026)",
+    "Travelling",
+    "Held ball"
+   ],
+   "question": "Saat dribble, bola terlepas dari tangan (fumble) tanpa ditangkap dua tangan, lalu pemain mengambilnya dan dribble lagi. Keputusan?",
+   "topic": "Dribbling"
+  },
+  {
+   "answer": 2,
+   "explanation": "Bonus 5x5 mulai team foul ke-5 per quarter.",
+   "format": "5x5",
+   "id": "q9",
+   "options": [
+    "Throw-in",
+    "1 FT",
+    "2 FT (bonus mulai team foul ke-5)",
+    "2 FT + possession"
+   ],
+   "question": "Quarter 3, team foul bertahan sudah 4. Foul personal non-shooting berikutnya dihukum…",
+   "topic": "Bonus"
+  },
+  {
+   "answer": 2,
+   "explanation": "Team foul 7–9 = 2 free throw (Art. 41 3x3).",
+   "format": "3x3",
+   "id": "q10",
+   "options": [
+    "Check-ball saja",
+    "1 FT",
+    "2 FT",
+    "2 FT + possession"
+   ],
+   "question": "3x3: foul personal non-shooting, itu team foul ke-8. Penalti?",
+   "topic": "Team Foul 3x3"
+  },
+  {
+   "answer": 2,
+   "explanation": "Team foul 10+ selalu 2 FT + possession, juga untuk foul shooting; tidak berlaku untuk technical.",
+   "format": "3x3",
+   "id": "q11",
+   "options": [
+    "1 FT",
+    "2 FT",
+    "2 FT + possession (team foul 10+ mengesampingkan penalti shooting)",
+    "Check-ball"
+   ],
+   "question": "3x3: foul pada penembak di dalam arc, tembakan gagal, itu team foul ke-11. Penalti?",
+   "topic": "Team Foul 3x3"
+  },
+  {
+   "answer": 1,
+   "explanation": "3x3 masih memakai unsportsmanlike: UF pertama 2 FT, selalu 2 team foul. Disruptive/DI adalah istilah 5x5 2026.",
+   "format": "3x3",
+   "id": "q12",
+   "options": [
+    "2 FT + possession, 1 team foul",
+    "2 FT tanpa possession tambahan, dihitung 2 team foul",
+    "1 FT, 1 team foul",
+    "Disruptive foul, marking DI"
+   ],
+   "question": "3x3: unsportsmanlike foul pertama seorang pemain, team foul masih di bawah 7. Penalti & hitungan team foul?",
+   "topic": "Unsportsmanlike 3x3"
+  },
+  {
+   "answer": 1,
+   "explanation": "Setelah perubahan penguasaan, bola wajib ke belakang arc sebelum menembak (Art. 30 3x3).",
+   "format": "3x3",
+   "id": "q13",
+   "options": [
+    "Gol sah 1 poin",
+    "Gol batal — belum clear ke belakang arc, possession lawan",
+    "Technical foul",
+    "Ulang check-ball untuk tim yang sama"
+   ],
+   "question": "Defender merebut bola (steal) di dalam arc lalu langsung menembak masuk tanpa clear. Keputusan?",
+   "topic": "Clear Ball"
+  },
+  {
+   "answer": 1,
+   "explanation": "Overtime 3x3: pertama mencetak 2 poin menang. Mencapai 21 di waktu normal juga langsung menang.",
+   "format": "3x3",
+   "id": "q14",
+   "options": [
+    "Tim unggul setelah 2 menit",
+    "Tim pertama mencetak 2 poin",
+    "Tim pertama mencetak poin berapa pun",
+    "Coin toss ulang"
+   ],
+   "question": "Skor 20–20 saat 10 menit habis. Overtime dimenangkan oleh…",
+   "topic": "Overtime 3x3"
+  },
+  {
+   "answer": 1,
+   "explanation": "Technical selalu 1 FT di 3x3 dan dikecualikan dari penalti team foul 10+.",
+   "format": "3x3",
+   "id": "q15",
+   "options": [
+    "2 FT + possession",
+    "1 FT, lalu possession tim yang berhak — penalti 10+ tidak berlaku untuk technical",
+    "2 FT saja",
+    "Check-ball tanpa FT"
+   ],
+   "question": "Technical foul di 3x3 saat team foul sudah 12. Penalti?",
+   "topic": "Technical 3x3"
+  },
+  {
+   "answer": 1,
+   "explanation": "Appendix B 2026: DI = disruptive, FL = flagrant.",
+   "format": "5x5",
+   "id": "q16",
+   "options": [
+    "U dan D",
+    "DI dan FL",
+    "T dan B",
+    "C dan GD"
+   ],
+   "question": "Marking scoresheet yang benar untuk disruptive dan flagrant foul?",
+   "topic": "Scoresheet 2026"
+  },
+  {
+   "answer": 1,
+   "explanation": "Setelah poin kemasukan bola wajib clear ke belakang arc sebelum menembak (Art. 30). Tembakan B2 sebelum clear adalah pelanggaran no-cleared ball yang dipanggil saat bola lepas; gol batal dan check-ball untuk lawan.",
+   "format": "3x3",
+   "id": "q17",
+   "options": [
+    "Gol B2 sah — setelah kemasukan tidak perlu clear",
+    "Panggil 'no-cleared ball' segera saat bola lepas dari tangan B2; poin tidak dihitung, check-ball untuk tim A",
+    "Technical foul untuk B2",
+    "Ulangi dengan check-ball untuk tim B"
+   ],
+   "question": "3x3: A1 baru mencetak poin. B1 mengambil bola di bawah ring lalu mengoper ke B2 yang masih di dalam arc; B2 langsung menembak dan masuk. Keputusan wasit?",
+   "topic": "Clear Ball Setelah Poin Kemasukan"
+  },
+  {
+   "answer": 2,
+   "explanation": "Defender tidak boleh memainkan/menghalangi bola di no-charge semi-circle setelah kemasukan. Tanpa kontak itu delay of game: warning pertama, pengulangan setelah warning menjadi technical foul. Bila terjadi kontak foul, barulah dipanggil defensive foul biasa.",
+   "format": "3x3",
+   "id": "q18",
+   "options": [
+    "Biarkan — defence bersih bukan foul",
+    "Delay of Game warning kedua untuk tim A",
+    "Technical foul untuk tim A karena mengulangi delay setelah warning",
+    "Defensive foul untuk A2"
+   ],
+   "question": "3x3: setelah A1 mencetak poin, B1 mengambil bola di bawah ring. A2 di dalam no-charge semi-circle bermain defence bersih tanpa kontak untuk mengganggu B1. Tim A sudah pernah menerima Delay of Game warning. Keputusan?",
+   "topic": "Clear Ball & No-Charge Semi-Circle"
+  },
+  {
+   "answer": 1,
+   "explanation": "Larangan memainkan bola hanya berlaku di dalam no-charge semi-circle saat resume setelah poin masuk. Di luar semi-circle defender boleh steal secara legal walau bola masih di dalam arc, tetapi tim yang steal wajib clear ke belakang arc sebelum menembak (Art. 30).",
+   "format": "3x3",
+   "id": "q19",
+   "options": [
+    "Langsung lay-up — steal membuat bola otomatis clear",
+    "Steal-nya legal, tetapi A2/tim A wajib clear ke belakang arc dulu sebelum menembak",
+    "Steal tidak sah — defender tidak boleh merebut bola sebelum lawan clear",
+    "Technical foul untuk A2 karena mengganggu clear ball"
+   ],
+   "question": "3x3: A1 baru mencetak poin. B1 mengambil bola di bawah ring, mendribble keluar dari no-charge semi-circle, lalu di dalam arc A2 melakukan steal bersih. Apa yang boleh dilakukan A2?",
+   "topic": "Steal di Luar No-Charge Semi-Circle"
+  },
+  {
+   "answer": 1,
+   "explanation": "Steal-nya sendiri legal karena terjadi di luar semi-circle, tetapi tim A belum clear. Tembakan/lay-up sebelum clear adalah pelanggaran no-cleared ball: poin batal dan check-ball untuk lawan. Bukan delay of game, karena bola sudah di luar semi-circle.",
+   "format": "3x3",
+   "id": "q20",
+   "options": [
+    "Gol sah 1 poin — steal bersih di luar semi-circle",
+    "Poin tidak dihitung — no-cleared ball, check-ball untuk tim B",
+    "Delay of Game warning untuk tim A",
+    "Gol sah, tetapi A2 diberi technical foul"
+   ],
+   "question": "3x3: setelah poin kemasukan, B1 keluar dari no-charge semi-circle membawa bola. A2 steal bersih di dalam arc lalu langsung lay-up dan bola masuk. Keputusan wasit?",
+   "topic": "Steal Lalu Lay-up Tanpa Clear"
+  },
+  {
+   "answer": 1,
+   "explanation": "Menyentuh bola setelah gol untuk menunda throw-in adalah technical Category 2 (delay). Sanksinya tetap 1 FT yang dieksekusi segera, lalu permainan dilanjutkan tim yang berhak (tim B throw-in dari belakang end line setelah gol sah). Category 2 tidak menghitung ke game disqualification, jadi kombinasi A1 belum tercapai.",
+   "format": "5x5",
+   "id": "q21",
+   "options": [
+    "Category 1 kedua — A1 game disqualification, 1 FT untuk tim B",
+    "Category 2 — 1 FT segera untuk tim B lalu throw-in tim B dari belakang end line; A1 tidak ter-diskualifikasi karena Category 2 tidak menghitung",
+    "Disruptive foul — 2 FT + throw-in frontcourt",
+    "Cukup Delay of Game warning, tanpa free throw"
+   ],
+   "question": "5x5 2026: A1 sudah punya 1 Category 1 technical. Setelah B1 mencetak gol, A1 sengaja menyentuh bola untuk menunda throw-in tim B. Sanksi dan akibatnya?",
+   "topic": "Sanksi Technical Category 1 vs 2"
+  },
+  {
+   "answer": 1,
+   "explanation": "Kontak keras berbahaya yang bukan legitimate basketball play melampaui disruptive dan masuk flagrant foul (Art. 38). Sanksinya FT sesuai situasi shooting (gol masuk +1 FT; gagal 2 FT) dilanjutkan throw-in frontcourt shot clock 14 detik. Flagrant menghitung ke game disqualification, jadi flagrant kedua membuat B1 keluar sisa pertandingan.",
+   "format": "5x5",
+   "id": "q22",
+   "options": [
+    "Disruptive foul — 2 FT + throw-in frontcourt, B1 tetap bermain",
+    "Flagrant foul — gol/FT sesuai situasi + throw-in frontcourt, dan B1 game disqualification karena flagrant kedua",
+    "Unsportsmanlike foul — 2 FT + throw-in, B1 disqualified",
+    "Technical Category 1 — 1 FT saja"
+   ],
+   "question": "5x5 2026: transisi 3 lawan 1, B1 yang tertinggal mendorong keras punggung A1 yang sedang lay-up sampai A1 terjatuh berbahaya, tanpa usaha memainkan bola. B1 sebelumnya sudah punya 1 flagrant. Keputusan?",
+   "topic": "Sanksi Disruptive vs Flagrant"
+  },
+  {
+   "answer": 1,
+   "explanation": "Unsportsmanlike kedua pemain yang sama selalu 2 FT + possession berapa pun jumlah team foul, dan pemain ter-diskualifikasi untuk sisa permainan (Art. 37 3x3). UF juga selalu dihitung 2 team foul.",
+   "format": "3x3",
+   "id": "q23",
+   "options": [
+    "2 free throw saja, karena team foul belum 7",
+    "2 free throw + possession (check-ball) untuk tim A, dan B1 ter-diskualifikasi sisa permainan",
+    "1 free throw, possession tim A",
+    "2 free throw + possession, tetapi B1 tetap boleh bermain"
+   ],
+   "question": "3x3: B1 melakukan unsportsmanlike foul keduanya dalam permainan ini. Total team foul tim B setelah foul ini baru 5. Sanksi yang benar?",
+   "topic": "Sanksi Unsportsmanlike Kedua 3x3"
+  }
+ ],
+ "rules": [
+  {
+   "article": "Art. 1",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": "3x3 memakai satu ring untuk kedua tim; tidak ada pergantian basket.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-1",
+   "isNew": true,
+   "keys": [
+    "Ada perubahan redaksional pada edisi 2026 — cek definisi terbaru di dokumen resmi.",
+    "Basket yang diserang/dijaga berganti setelah half-time.",
+    "Istilah kunci: control, live/dead ball, frontcourt/backcourt, act of shooting."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Gunakan definisi resmi saat menafsirkan artikel lain.",
+    "Bila ragu pada istilah, rujuk Art. 1 sebelum memutuskan."
+   ],
+   "related": [],
+   "searchText": "art. 1 definitions — definisi istilah dasar permainan: dua tim berusaha memasukkan bola ke ring lawan dan mencegah lawan mencetak angka; pemenang adalah tim dengan poin lebih banyak di akhir waktu bermain. ada perubahan redaksional pada edisi 2026 — cek definisi terbaru di dokumen resmi. basket yang diserang/dijaga berganti setelah half-time. istilah kunci: control, live/dead ball, frontcourt/backcourt, act of shooting. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Istilah dasar permainan: dua tim berusaha memasukkan bola ke ring lawan dan mencegah lawan mencetak angka; pemenang adalah tim dengan poin lebih banyak di akhir waktu bermain.",
+   "title": "Definitions — Definisi",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 2",
+   "category": "Lapangan & Peralatan",
+   "diagram": null,
+   "diff": "3x3: lapangan 15 × 11 m, satu ring, bola size 6 dengan berat size 7.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-2",
+   "isNew": true,
+   "keys": [
+    "Perubahan peralatan/ruang pada 2026 (termasuk LED/penanda) — verifikasi venue sebelum tip-off.",
+    "Bola putra size 7, putri size 6 (sesuai kategori kompetisi).",
+    "Garis adalah bagian area di luarnya (out-of-bounds)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa ring, net, backboard padding, clock, shot clock, buzzer, possession arrow.",
+    "Pastikan garis dan area substitusi/time-out jelas."
+   ],
+   "related": [],
+   "searchText": "art. 2 court and equipment — lapangan & peralatan lapangan 28 × 15 m, ring setinggi 3,05 m, garis 3 poin 6,75 m, area restricted/paint, backboard, bola, game clock, shot clock, scoresheet dan peralatan meja resmi. perubahan peralatan/ruang pada 2026 (termasuk led/penanda) — verifikasi venue sebelum tip-off. bola putra size 7, putri size 6 (sesuai kategori kompetisi). garis adalah bagian area di luarnya (out-of-bounds). lapangan & peralatan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Lapangan 28 × 15 m, ring setinggi 3,05 m, garis 3 poin 6,75 m, area restricted/paint, backboard, bola, game clock, shot clock, scoresheet dan peralatan meja resmi.",
+   "title": "Court and Equipment — Lapangan & Peralatan",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 3",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": "3x3: tim 4 pemain (3 di lapangan + 1 cadangan), tanpa pelatih di bangku pada kompetisi resmi FIBA 3x3.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-3",
+   "isNew": false,
+   "keys": [
+    "Minimal 5 pemain siap bermain saat pertandingan dimulai.",
+    "Pemain yang didiskualifikasi/cedera diganti sesuai aturan substitusi.",
+    "Kapten ditandai di scoresheet."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Cek daftar pemain, nomor, dan lisensi sebelum pertandingan.",
+    "Konfirmasi starting five ke scorer minimal 10 menit sebelum mulai (sesuai kompetisi)."
+   ],
+   "related": [],
+   "searchText": "art. 3 teams — tim setiap tim maksimal 12 pemain yang berhak bermain, pelatih kepala, asisten, dan pendamping tim sesuai regulasi kompetisi. minimal 5 pemain siap bermain saat pertandingan dimulai. pemain yang didiskualifikasi/cedera diganti sesuai aturan substitusi. kapten ditandai di scoresheet. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Setiap tim maksimal 12 pemain yang berhak bermain, pelatih kepala, asisten, dan pendamping tim sesuai regulasi kompetisi.",
+   "title": "Teams — Tim",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 4",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-4",
+   "isNew": true,
+   "keys": [
+    "Nomor 0, 00, 1–99 sesuai regulasi (cek kompetisi lokal).",
+    "Pemain berdarah harus diganti sampai darah berhenti dan seragam dibersihkan/diganti.",
+    "Benda yang membahayakan (gelang, anting, kuku panjang) tidak boleh dipakai."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa perlengkapan saat pemanasan.",
+    "Cedera: hentikan bila perlu, beri waktu perawatan sesuai aturan, wajib substitusi bila tidak bisa lanjut segera."
+   ],
+   "related": [],
+   "searchText": "art. 4 players: equipment and injuries — perlengkapan & cedera pemain seragam bernomor, sepatu, larangan benda berbahaya/perhiasan, serta penanganan pemain cedera dan darah. nomor 0, 00, 1–99 sesuai regulasi (cek kompetisi lokal). pemain berdarah harus diganti sampai darah berhenti dan seragam dibersihkan/diganti. benda yang membahayakan (gelang, anting, kuku panjang) tidak boleh dipakai. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Seragam bernomor, sepatu, larangan benda berbahaya/perhiasan, serta penanganan pemain cedera dan darah.",
+   "title": "Players: Equipment and Injuries — Perlengkapan & Cedera Pemain",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 5",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-5",
+   "isNew": false,
+   "keys": [
+    "Wasit tidak menghentikan serangan yang sedang berjalan hanya karena cedera, kecuali cedera serius/berbahaya.",
+    "Pemain cedera yang mendapat perawatan di lapangan harus diganti (kecuali situasi khusus free throw/time-out)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Nilai bahaya; tiup peluit pada momen aman pertama.",
+    "Kelola substitusi dan restart sesuai status bola."
+   ],
+   "related": [],
+   "searchText": "art. 5 players: injuries — pemain cedera prosedur bila pemain cedera saat bola hidup/mati dan kapan wasit menghentikan permainan. wasit tidak menghentikan serangan yang sedang berjalan hanya karena cedera, kecuali cedera serius/berbahaya. pemain cedera yang mendapat perawatan di lapangan harus diganti (kecuali situasi khusus free throw/time-out). tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Prosedur bila pemain cedera saat bola hidup/mati dan kapan wasit menghentikan permainan.",
+   "title": "Players: Injuries — Pemain Cedera",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 6",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-6",
+   "isNew": false,
+   "keys": [
+    "Kapten bertindak sebagai pelatih bila tidak ada pelatih.",
+    "Protes berlebihan tetap bisa kena technical foul."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Terima pertanyaan kapten dengan tenang, jawab singkat.",
+    "Catat kapten di scoresheet."
+   ],
+   "related": [],
+   "searchText": "art. 6 captain: duties and powers — kapten kapten adalah perwakilan tim di lapangan; hanya kapten yang boleh berkomunikasi sopan dengan wasit saat bola mati dan clock berhenti untuk meminta klarifikasi. kapten bertindak sebagai pelatih bila tidak ada pelatih. protes berlebihan tetap bisa kena technical foul. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kapten adalah perwakilan tim di lapangan; hanya kapten yang boleh berkomunikasi sopan dengan wasit saat bola mati dan clock berhenti untuk meminta klarifikasi.",
+   "title": "Captain: Duties and Powers — Kapten",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 7",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-7",
+   "isNew": false,
+   "keys": [
+    "Hanya pelatih kepala yang boleh berdiri/berkomunikasi dengan meja selama pertandingan (asisten terbatas).",
+    "Technical foul bangku dicatat ke pelatih (B/C sesuai jenis)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tegur area bangku sejak awal.",
+    "Permintaan time-out/substitusi hanya diakui lewat scorer."
+   ],
+   "related": [],
+   "searchText": "art. 7 coaches: duties and powers — pelatih pelatih kepala bertanggung jawab atas perilaku bangku tim, meminta time-out/substitusi lewat meja, dan berada di area bangku tim. hanya pelatih kepala yang boleh berdiri/berkomunikasi dengan meja selama pertandingan (asisten terbatas). technical foul bangku dicatat ke pelatih (b/c sesuai jenis). tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pelatih kepala bertanggung jawab atas perilaku bangku tim, meminta time-out/substitusi lewat meja, dan berada di area bangku tim.",
+   "title": "Coaches: Duties and Powers — Pelatih",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 8",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": "3x3: 1 periode 10 menit atau 21 poin; overtime dimenangkan tim pertama mencetak 2 poin.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-8",
+   "isNew": false,
+   "keys": [
+    "Clock berhenti saat bola mati sesuai aturan.",
+    "Extra period: foul tim quarter 4 berlanjut; time-out baru 1 per extra period."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Konfirmasi durasi dengan meja sebelum tip-off.",
+    "Di akhir quarter, pastikan skor dan foul tercatat benar."
+   ],
+   "related": [],
+   "searchText": "art. 8 playing time, tied score and extra periods — waktu bermain 4 quarter × 10 menit, istirahat half-time 15 menit, jeda antar-quarter 2 menit. skor imbang di akhir quarter 4 → extra period 5 menit, diulang sampai ada pemenang. clock berhenti saat bola mati sesuai aturan. extra period: foul tim quarter 4 berlanjut; time-out baru 1 per extra period. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "4 quarter × 10 menit, istirahat half-time 15 menit, jeda antar-quarter 2 menit. Skor imbang di akhir quarter 4 → extra period 5 menit, diulang sampai ada pemenang.",
+   "title": "Playing Time, Tied Score and Extra Periods — Waktu Bermain",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 9",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-9",
+   "isNew": false,
+   "keys": [
+    "Tim tidak boleh memulai dengan kurang dari 5 pemain siap.",
+    "Arah serangan berganti di half-time."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Jump ball: toss lurus, pemain tidak menangkap sebelum bola mencapai titik tertinggi/disentuh sah.",
+    "Catat tim yang pertama mengontrol bola untuk possession arrow."
+   ],
+   "related": [],
+   "searchText": "art. 9 beginning and end of a period — awal & akhir periode periode dimulai dengan jump ball (quarter 1) atau throw-in alternating possession (quarter berikutnya), berakhir saat sinyal clock berbunyi. tim tidak boleh memulai dengan kurang dari 5 pemain siap. arah serangan berganti di half-time. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Periode dimulai dengan jump ball (quarter 1) atau throw-in alternating possession (quarter berikutnya), berakhir saat sinyal clock berbunyi.",
+   "title": "Beginning and End of a Period — Awal & Akhir Periode",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 10",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-10",
+   "isNew": false,
+   "keys": [
+    "Gol yang terjadi saat bola dead umumnya tidak sah, kecuali foul saat act of shooting dan situasi khusus.",
+    "Status bola menentukan sah/tidaknya skor dan restart."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tentukan live/dead sebelum memutuskan skor.",
+    "Komunikasikan restart dengan sinyal yang jelas."
+   ],
+   "related": [],
+   "searchText": "art. 10 status of the ball — status bola bola live saat jump ball/throw-in/free throw sesuai momennya; dead saat gol, peluit, clock habis, dan situasi yang ditentukan. gol yang terjadi saat bola dead umumnya tidak sah, kecuali foul saat act of shooting dan situasi khusus. status bola menentukan sah/tidaknya skor dan restart. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Bola live saat jump ball/throw-in/free throw sesuai momennya; dead saat gol, peluit, clock habis, dan situasi yang ditentukan.",
+   "title": "Status of the Ball — Status Bola",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 11",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-11",
+   "isNew": false,
+   "keys": [
+    "Menyentuh garis = menyentuh area di luar garis itu.",
+    "Pemain airborne posisinya mengikuti titik lepas landas terakhir."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Nilai kontak lantai, bukan posisi tubuh di udara.",
+    "Crew saling bantu untuk garis jauh."
+   ],
+   "related": [],
+   "searchText": "art. 11 location of a player and an official — posisi pemain/wasit posisi pemain ditentukan oleh tempat ia menyentuh lantai; wasit dianggap berada di posisi yang sama dengan pemain yang ia awasi untuk keputusan garis. menyentuh garis = menyentuh area di luar garis itu. pemain airborne posisinya mengikuti titik lepas landas terakhir. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Posisi pemain ditentukan oleh tempat ia menyentuh lantai; wasit dianggap berada di posisi yang sama dengan pemain yang ia awasi untuk keputusan garis.",
+   "title": "Location of a Player and an Official — Posisi Pemain/Wasit",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 12",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-12",
+   "isNew": false,
+   "keys": [
+    "Held ball, bola terjepit, double foul tanpa penalti lain, dll. → alternating possession.",
+    "Throw-in alternating possession dari titik terdekat tempat situasi terjadi."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tunjuk arah possession arrow dengan jelas.",
+    "Scorer membalik arrow setelah throw-in selesai/dilanggar."
+   ],
+   "related": [],
+   "searchText": "art. 12 jump ball and alternating possession — jump ball & possession bergantian jump ball membuka pertandingan; situasi jump ball berikutnya diselesaikan dengan alternating possession throw-in sesuai possession arrow. held ball, bola terjepit, double foul tanpa penalti lain, dll. → alternating possession. throw-in alternating possession dari titik terdekat tempat situasi terjadi. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Jump ball membuka pertandingan; situasi jump ball berikutnya diselesaikan dengan alternating possession throw-in sesuai possession arrow.",
+   "title": "Jump Ball and Alternating Possession — Jump Ball & Possession Bergantian",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 13",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-13",
+   "isNew": false,
+   "keys": [
+    "Sentuhan kaki/betis tidak sengaja bukan violation.",
+    "Menggiring dan mengoper adalah cara sah memindahkan bola."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tiup hanya untuk kesengajaan yang memberi keuntungan.",
+    "Restart throw-in untuk lawan dari titik terdekat."
+   ],
+   "related": [],
+   "searchText": "art. 13 how the ball is played — cara memainkan bola bola dimainkan dengan tangan; berlari sambil membawa, menendang sengaja, atau memukul dengan kepalan adalah violation. sentuhan kaki/betis tidak sengaja bukan violation. menggiring dan mengoper adalah cara sah memindahkan bola. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Bola dimainkan dengan tangan; berlari sambil membawa, menendang sengaja, atau memukul dengan kepalan adalah violation.",
+   "title": "How the Ball is Played — Cara Memainkan Bola",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 14",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-14",
+   "isNew": false,
+   "keys": [
+    "Kontrol tim menentukan team foul ofensif, backcourt, dan shot clock.",
+    "Dribble yang lepas sesaat belum tentu kehilangan kontrol (lihat Art. 24 versi 2026)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tetapkan kontrol sebelum menilai violation/foul ofensif."
+   ],
+   "related": [],
+   "searchText": "art. 14 control of the ball — penguasaan bola tim mengontrol bola saat pemainnya memegang/menggiring bola hidup, atau bola tersedia untuk throw-in/free throw tim itu; kontrol berakhir saat lawan menguasai, bola dead, atau bola lepas untuk tembakan. kontrol tim menentukan team foul ofensif, backcourt, dan shot clock. dribble yang lepas sesaat belum tentu kehilangan kontrol (lihat art. 24 versi 2026). permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim mengontrol bola saat pemainnya memegang/menggiring bola hidup, atau bola tersedia untuk throw-in/free throw tim itu; kontrol berakhir saat lawan menguasai, bola dead, atau bola lepas untuk tembakan.",
+   "title": "Control of the Ball — Penguasaan Bola",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 15",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-15",
+   "isNew": true,
+   "keys": [
+    "BARU/BERUBAH 2026: kriteria awal act of shooting diperjelas — gerakan berkelanjutan menuju ring vs lompatan menembak.",
+    "Act berakhir saat bola lepas, atau pemain kembali ke lantai bila tembakan belum lepas.",
+    "Foul pada penembak: gol sah + 1 FT; gagal: 2 FT (3 FT bila dari belakang arc)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tentukan: sudah act of shooting atau masih drive biasa?",
+    "Bila foul sebelum act dimulai dan bukan bonus: throw-in; bila act sudah dimulai: free throw sesuai nilai tembakan.",
+    "Laporkan nomor pemain, jenis foul, jumlah FT ke meja."
+   ],
+   "related": [],
+   "searchText": "art. 15 player in the act of shooting — gerakan menembak klarifikasi 2026: membedakan jump shot dan continuous drive/movement untuk menentukan kapan act of shooting dimulai dan berakhir, termasuk foul sebelum bola lepas. baru/berubah 2026: kriteria awal act of shooting diperjelas — gerakan berkelanjutan menuju ring vs lompatan menembak. act berakhir saat bola lepas, atau pemain kembali ke lantai bila tembakan belum lepas. foul pada penembak: gol sah + 1 ft; gagal: 2 ft (3 ft bila dari belakang arc). permainan",
+   "sections": [],
+   "signal": "Sinyal foul + jumlah free throw (1/2/3 jari).",
+   "source": null,
+   "summary": "Klarifikasi 2026: membedakan jump shot dan continuous drive/movement untuk menentukan kapan act of shooting dimulai dan berakhir, termasuk foul sebelum bola lepas.",
+   "title": "Player in the Act of Shooting — Gerakan Menembak",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 16",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-16",
+   "isNew": false,
+   "keys": [
+    "Kaki menyentuh garis 3 poin → 2 poin.",
+    "Gol saat buzzer: bola harus sudah lepas dari tangan sebelum sinyal akhir periode."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Sinyal 2/3 poin; konfirmasi ke scorer.",
+    "Ragu 2 vs 3: crew conference / IRS bila tersedia."
+   ],
+   "related": [],
+   "searchText": "art. 16 goal: when made and its value — gol & nilainya gol terjadi saat bola hidup masuk dari atas dan tinggal/lewat ring. nilai: 2 poin, 3 poin dari belakang arc, 1 poin free throw; gol tidak sengaja ke ring sendiri dihitung untuk kapten lawan. kaki menyentuh garis 3 poin → 2 poin. gol saat buzzer: bola harus sudah lepas dari tangan sebelum sinyal akhir periode. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Gol terjadi saat bola hidup masuk dari atas dan tinggal/lewat ring. Nilai: 2 poin, 3 poin dari belakang arc, 1 poin free throw; gol tidak sengaja ke ring sendiri dihitung untuk kapten lawan.",
+   "title": "Goal: When Made and Its Value — Gol & Nilainya",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 17",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": "3x3 tidak ada throw-in biasa: restart dead ball memakai check-ball di belakang arc.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-17",
+   "isNew": false,
+   "keys": [
+    "Throw-in frontcourt setelah time-out di 2 menit terakhir quarter 4/extra period (garis throw-in).",
+    "Pelanggaran throw-in → bola untuk lawan dari titik sama."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Serahkan/taruh bola tersedia, mulai hitungan 5 detik.",
+    "Tunjuk arah dan titik throw-in dengan jelas."
+   ],
+   "related": [],
+   "searchText": "art. 17 throw-in — lemparan ke dalam restart dari luar garis: pelempar 5 detik, tidak boleh masuk lapangan sebelum bola lepas, rekan tidak boleh menerima hand-off di luar, lawan minimal 1 m. throw-in frontcourt setelah time-out di 2 menit terakhir quarter 4/extra period (garis throw-in). pelanggaran throw-in → bola untuk lawan dari titik sama. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Restart dari luar garis: pelempar 5 detik, tidak boleh masuk lapangan sebelum bola lepas, rekan tidak boleh menerima hand-off di luar, lawan minimal 1 m.",
+   "title": "Throw-in — Lemparan ke Dalam",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 18",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": "3x3: 1 time-out 30 detik per tim, diminta pemain/pelatih saat bola dead sebelum check-ball.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-18",
+   "isNew": false,
+   "keys": [
+    "Kesempatan: bola dead & clock berhenti, atau lawan mencetak gol di quarter 4/extra period 2 menit terakhir.",
+    "Time-out tidak terpakai tidak dibawa ke half berikutnya."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Akui permintaan hanya dari scorer.",
+    "Kelola durasi 60 detik dan panggilan kembali."
+   ],
+   "related": [],
+   "searchText": "art. 18 time-out — jeda waktu time-out 1 menit: 2 di half pertama, 3 di half kedua (maks 2 di 2 menit terakhir quarter 4), 1 per extra period. diminta pelatih lewat scorer saat kesempatan time-out. kesempatan: bola dead & clock berhenti, atau lawan mencetak gol di quarter 4/extra period 2 menit terakhir. time-out tidak terpakai tidak dibawa ke half berikutnya. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Time-out 1 menit: 2 di half pertama, 3 di half kedua (maks 2 di 2 menit terakhir quarter 4), 1 per extra period. Diminta pelatih lewat scorer saat kesempatan time-out.",
+   "title": "Time-out — Jeda Waktu",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 19",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": "3x3: substitusi saat dead ball sebelum check-ball, di area substitusi, tanpa perlu melapor ke meja dengan cara yang sama.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-19",
+   "isNew": false,
+   "keys": [
+    "Pemain yang diganti karena 5 foul/cedera wajib diganti segera.",
+    "Substitusi ilegal/delay bisa kena technical Category 2 (administratif)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Akui lewat scorer, panggil pemain masuk dengan sinyal.",
+    "Pastikan jumlah pemain di lapangan benar sebelum restart."
+   ],
+   "related": [],
+   "searchText": "art. 19 substitution — pergantian pemain substitusi saat kesempatan substitusi: bola dead, clock berhenti, dan kondisi yang ditentukan; pemain masuk harus melapor ke scorer dan menunggu isyarat wasit. pemain yang diganti karena 5 foul/cedera wajib diganti segera. substitusi ilegal/delay bisa kena technical category 2 (administratif). tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Substitusi saat kesempatan substitusi: bola dead, clock berhenti, dan kondisi yang ditentukan; pemain masuk harus melapor ke scorer dan menunggu isyarat wasit.",
+   "title": "Substitution — Pergantian Pemain",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 20",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-20",
+   "isNew": false,
+   "keys": [
+    "Forfeit juga berdampak klasifikasi (0 poin klasemen).",
+    "Crew chief melaporkan ke penyelenggara."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tunggu tenggat resmi, dokumentasikan.",
+    "Jangan memulai pertandingan tanpa syarat minimum."
+   ],
+   "related": [],
+   "searchText": "art. 20 game lost by forfeit — kalah forfeit tim kalah forfeit bila tidak hadir/tidak siap dengan 5 pemain 15 menit setelah jadwal, menolak bermain, atau menghalangi jalannya pertandingan. skor tercatat 20–0. forfeit juga berdampak klasifikasi (0 poin klasemen). crew chief melaporkan ke penyelenggara. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim kalah forfeit bila tidak hadir/tidak siap dengan 5 pemain 15 menit setelah jadwal, menolak bermain, atau menghalangi jalannya pertandingan. Skor tercatat 20–0.",
+   "title": "Game Lost by Forfeit — Kalah Forfeit",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 21",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-21",
+   "isNew": false,
+   "keys": [
+    "Berbeda dari forfeit (sebelum/saat mulai).",
+    "Laporkan ke penyelenggara untuk klasifikasi."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hentikan pertandingan, catat skor dan waktu.",
+    "Konfirmasi dengan commissioner/meja."
+   ],
+   "related": [],
+   "searchText": "art. 21 game lost by default — kalah default tim kalah default bila pemain siap bermain kurang dari 2 di lapangan selama pertandingan; skor saat itu berlaku bila tim lawan unggul, atau 2–0 bila belum unggul. berbeda dari forfeit (sebelum/saat mulai). laporkan ke penyelenggara untuk klasifikasi. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim kalah default bila pemain siap bermain kurang dari 2 di lapangan selama pertandingan; skor saat itu berlaku bila tim lawan unggul, atau 2–0 bila belum unggul.",
+   "title": "Game Lost by Default — Kalah Default",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 22",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-22",
+   "isNew": false,
+   "keys": [
+    "Tidak ada free throw untuk violation biasa.",
+    "Gol yang terjadi bersamaan dengan violation ofensif dibatalkan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tiup, sinyal violation, tunjuk arah possession."
+   ],
+   "related": [],
+   "searchText": "art. 22 violations — pelanggaran (umum) violation adalah pelanggaran aturan yang sanksinya bola diberikan ke lawan untuk throw-in dari titik terdekat, kecuali ditentukan lain. tidak ada free throw untuk violation biasa. gol yang terjadi bersamaan dengan violation ofensif dibatalkan. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Violation adalah pelanggaran aturan yang sanksinya bola diberikan ke lawan untuk throw-in dari titik terdekat, kecuali ditentukan lain.",
+   "title": "Violations — Pelanggaran (Umum)",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 23",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-23",
+   "isNew": false,
+   "keys": [
+    "Bola menyentuh wasit = menyentuh lantai di posisi wasit.",
+    "Bola lewat atas backboard = out."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tentukan sentuhan terakhir; crew bantu bila ragu.",
+    "Throw-in dari titik terdekat, bukan dari belakang backboard."
+   ],
+   "related": [],
+   "searchText": "art. 23 player out-of-bounds and ball out-of-bounds pemain/bola out bila menyentuh lantai/benda di luar garis atau penyangga backboard; bola diberikan ke lawan tim yang terakhir menyentuh. bola menyentuh wasit = menyentuh lantai di posisi wasit. bola lewat atas backboard = out. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pemain/bola out bila menyentuh lantai/benda di luar garis atau penyangga backboard; bola diberikan ke lawan tim yang terakhir menyentuh.",
+   "title": "Player Out-of-bounds and Ball Out-of-bounds",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 24",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-24",
+   "isNew": true,
+   "keys": [
+    "BARU/BERUBAH 2026: bola lepas/fumble yang bukan karena kontrol penuh tidak otomatis mengakhiri dribble.",
+    "Dribble berakhir saat bola ditangkap dua tangan / dibiarkan berhenti di tangan.",
+    "Setelah dribble berakhir, dribble lagi = violation; pivot foot tetap berlaku."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Bedakan fumble (belum kontrol) vs tangkapan penuh.",
+    "Bila double dribble: tiup, sinyal, throw-in lawan."
+   ],
+   "related": [],
+   "searchText": "art. 24 dribbling — menggiring bola klarifikasi 2026 tentang kehilangan kontrol bola: kapan dribble berakhir dan kapan dribble kedua (double dribble) terjadi. baru/berubah 2026: bola lepas/fumble yang bukan karena kontrol penuh tidak otomatis mengakhiri dribble. dribble berakhir saat bola ditangkap dua tangan / dibiarkan berhenti di tangan. setelah dribble berakhir, dribble lagi = violation; pivot foot tetap berlaku. violations",
+   "sections": [],
+   "signal": "Sinyal double dribble: dua tangan bergantian menepuk.",
+   "source": null,
+   "summary": "Klarifikasi 2026 tentang kehilangan kontrol bola: kapan dribble berakhir dan kapan dribble kedua (double dribble) terjadi.",
+   "title": "Dribbling — Menggiring Bola",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 25",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-25",
+   "isNew": false,
+   "keys": [
+    "Pivot foot terangkat sebelum dribble lepas = travelling.",
+    "Jatuh sambil memegang bola lalu bangun/berguling = travelling; meluncur karena momentum bukan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Amati pivot foot dan gather.",
+    "Tiup hanya bila keuntungan jelas / pelanggaran nyata."
+   ],
+   "related": [],
+   "searchText": "art. 25 travelling — langkah (travelling) pemain dengan bola hidup tidak boleh menggerakkan pivot foot melebihi batas: langkah sah saat menangkap sambil bergerak, gather step, dan larangan jatuh/berguling sambil memegang bola. pivot foot terangkat sebelum dribble lepas = travelling. jatuh sambil memegang bola lalu bangun/berguling = travelling; meluncur karena momentum bukan. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pemain dengan bola hidup tidak boleh menggerakkan pivot foot melebihi batas: langkah sah saat menangkap sambil bergerak, gather step, dan larangan jatuh/berguling sambil memegang bola.",
+   "title": "Travelling — Langkah (Travelling)",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 26",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-26",
+   "isNew": false,
+   "keys": [
+    "Keluar dengan kedua kaki mengosongkan hitungan.",
+    "Toleransi bila sedang menembak/keluar area."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hitung diam-diam, beri kesempatan keluar.",
+    "Tiup bila menetap dan memberi keuntungan posisi."
+   ],
+   "related": [],
+   "searchText": "art. 26 3 seconds — 3 detik pemain ofensif tidak boleh berada di restricted area lawan lebih dari 3 detik berturut-turut saat timnya mengontrol bola hidup di frontcourt dan clock berjalan. keluar dengan kedua kaki mengosongkan hitungan. toleransi bila sedang menembak/keluar area. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pemain ofensif tidak boleh berada di restricted area lawan lebih dari 3 detik berturut-turut saat timnya mengontrol bola hidup di frontcourt dan clock berjalan.",
+   "title": "3 Seconds — 3 Detik",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 27",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-27",
+   "isNew": false,
+   "keys": [
+    "Hitungan berhenti saat dribble dimulai / jarak lepas.",
+    "Berlaku di seluruh lapangan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hitung dengan gerakan tangan terlihat.",
+    "Tiup pada detik ke-5 bila belum ada aksi sah."
+   ],
+   "related": [],
+   "searchText": "art. 27 closely guarded player — pemain dijaga ketat pemain memegang bola hidup yang dijaga ketat (jarak ≤1 m, posisi guarding aktif) harus mengoper, menembak, atau menggiring dalam 5 detik. hitungan berhenti saat dribble dimulai / jarak lepas. berlaku di seluruh lapangan. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pemain memegang bola hidup yang dijaga ketat (jarak ≤1 m, posisi guarding aktif) harus mengoper, menembak, atau menggiring dalam 5 detik.",
+   "title": "Closely Guarded Player — Pemain Dijaga Ketat",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 28",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-28",
+   "isNew": false,
+   "keys": [
+    "Bola ke frontcourt saat menyentuh frontcourt/pemain frontcourt/wasit frontcourt.",
+    "Foul/violation lawan memberi hitungan baru sesuai situasi throw-in."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hitung 8 detik terlihat; tiup bila lewat.",
+    "Restart throw-in lawan di frontcourt mereka."
+   ],
+   "related": [],
+   "searchText": "art. 28 8 seconds — 8 detik tim yang mengontrol bola hidup di backcourt harus membawa bola ke frontcourt dalam 8 detik. bola ke frontcourt saat menyentuh frontcourt/pemain frontcourt/wasit frontcourt. foul/violation lawan memberi hitungan baru sesuai situasi throw-in. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim yang mengontrol bola hidup di backcourt harus membawa bola ke frontcourt dalam 8 detik.",
+   "title": "8 Seconds — 8 Detik",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 29",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": "3x3: shot clock 12 detik, reset 12 pada penguasaan baru/check-ball.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-29",
+   "isNew": false,
+   "keys": [
+    "Tembakan harus lepas sebelum buzzer dan menyentuh ring.",
+    "Bola terjepit di ring: alternating possession, shot clock sesuai penguasaan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Koordinasi dengan shot clock operator.",
+    "Tiup violation bila buzzer berbunyi dan bola belum menyentuh ring/tidak sah."
+   ],
+   "related": [],
+   "searchText": "art. 29 24 seconds — shot clock 24 detik tim harus melepaskan tembakan yang menyentuh ring dalam 24 detik; reset 14 detik pada situasi tertentu (rebound ofensif setelah ring, foul/violation di frontcourt dengan sisa <14). tembakan harus lepas sebelum buzzer dan menyentuh ring. bola terjepit di ring: alternating possession, shot clock sesuai penguasaan. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim harus melepaskan tembakan yang menyentuh ring dalam 24 detik; reset 14 detik pada situasi tertentu (rebound ofensif setelah ring, foul/violation di frontcourt dengan sisa <14).",
+   "title": "24 Seconds — Shot Clock 24 Detik",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 30",
+   "category": "Violations",
+   "diagram": null,
+   "diff": "3x3 tidak ada backcourt; yang ada kewajiban clear ball ke belakang arc (Art. 30 versi 3x3).",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-30",
+   "isNew": false,
+   "keys": [
+    "Defleksi lawan yang tidak mengontrol tidak menghapus pelanggaran bila syarat terpenuhi.",
+    "Throw-in frontcourt: bola tidak boleh dioper langsung ke backcourt secara ilegal."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tetapkan kontrol frontcourt dan sentuhan terakhir.",
+    "Throw-in lawan dari titik violation."
+   ],
+   "related": [],
+   "searchText": "art. 30 ball returned to the backcourt — backcourt violation tim yang mengontrol bola di frontcourt tidak boleh menyebabkan bola kembali ke backcourt secara ilegal (last touch frontcourt, first touch backcourt oleh tim sama). defleksi lawan yang tidak mengontrol tidak menghapus pelanggaran bila syarat terpenuhi. throw-in frontcourt: bola tidak boleh dioper langsung ke backcourt secara ilegal. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim yang mengontrol bola di frontcourt tidak boleh menyebabkan bola kembali ke backcourt secara ilegal (last touch frontcourt, first touch backcourt oleh tim sama).",
+   "title": "Ball Returned to the Backcourt — Backcourt Violation",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 31",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-31",
+   "isNew": false,
+   "keys": [
+    "Sanksi: gol dihitung untuk tim penembak (2/3 poin) atau dibatalkan bila dilakukan penyerang.",
+    "Defensive goaltending pada free throw terakhir dapat menjadi technical Category 2 (2026)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tiup, sinyal goaltending, beri poin yang sesuai.",
+    "Restart throw-in tim yang kemasukan dari garis akhir (setelah gol dihitung)."
+   ],
+   "related": [],
+   "searchText": "art. 31 goaltending and interference — goaltending bola tembakan yang sedang turun menuju ring / di atas ring tidak boleh disentuh; menyentuh ring/backboard saat bola di ring, atau menghalangi free throw, adalah interference. sanksi: gol dihitung untuk tim penembak (2/3 poin) atau dibatalkan bila dilakukan penyerang. defensive goaltending pada free throw terakhir dapat menjadi technical category 2 (2026). violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Bola tembakan yang sedang turun menuju ring / di atas ring tidak boleh disentuh; menyentuh ring/backboard saat bola di ring, atau menghalangi free throw, adalah interference.",
+   "title": "Goaltending and Interference — Goaltending",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 32",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "3x3 (Interpretations 1 Jan 2026) MASIH memakai unsportsmanlike foul — jangan samakan dengan 5x5 2026.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-32",
+   "isNew": true,
+   "keys": [
+    "Istilah unsportsmanlike foul TIDAK berlaku lagi di 5x5 sejak 1 Okt 2026.",
+    "Setiap foul pemain dihitung ke 5 foul pribadi dan team foul (sesuai jenis)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Klasifikasikan dulu: kontak biasa, taktis mengganggu, atau berbahaya/berlebihan.",
+    "Laporkan jenis + nomor + penalti ke meja dengan sinyal resmi."
+   ],
+   "related": [],
+   "searchText": "art. 32 fouls — foul (umum) foul adalah pelanggaran kontak personal / perilaku tidak sportif. jenis 2026: personal, technical (cat 1/2), disruptive, flagrant, disqualifying, double, fighting. istilah unsportsmanlike foul tidak berlaku lagi di 5x5 sejak 1 okt 2026. setiap foul pemain dihitung ke 5 foul pribadi dan team foul (sesuai jenis). foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Foul adalah pelanggaran kontak personal / perilaku tidak sportif. Jenis 2026: personal, technical (Cat 1/2), disruptive, flagrant, disqualifying, double, fighting.",
+   "title": "Fouls — Foul (Umum)",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 33",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-33",
+   "isNew": false,
+   "keys": [
+    "Pemain berhak atas ruang cylinder-nya; kontak yang menggeser lawan umumnya foul.",
+    "Screen ilegal: bergerak saat kontak, jarak tidak cukup, kaki terlalu lebar.",
+    "No-charge semi-circle: kontak di dalam area oleh defender sekunder umumnya bukan charging."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Nilai siapa yang menyebabkan kontak dan apakah ada disadvantage.",
+    "Jangan tiup kontak insidental tanpa pengaruh permainan."
+   ],
+   "related": [],
+   "searchText": "art. 33 contact: general principles — prinsip kontak cylinder principle, verticality, legal guarding position, screening, charging/blocking, hand-checking, dan prinsip advantage/disadvantage. pemain berhak atas ruang cylinder-nya; kontak yang menggeser lawan umumnya foul. screen ilegal: bergerak saat kontak, jarak tidak cukup, kaki terlalu lebar. no-charge semi-circle: kontak di dalam area oleh defender sekunder umumnya bukan charging. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Cylinder principle, verticality, legal guarding position, screening, charging/blocking, hand-checking, dan prinsip advantage/disadvantage.",
+   "title": "Contact: General Principles — Prinsip Kontak",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 34",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-34",
+   "isNew": false,
+   "keys": [
+    "Foul ofensif (team control): tidak ada free throw untuk lawan, bola untuk lawan.",
+    "Bonus: team foul ke-5 per quarter → 2 FT untuk foul non-shooting berikutnya."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tiup, sinyal jenis kontak, nomor pelaku, arah/FT.",
+    "Catat team foul; beri tahu bila sudah bonus."
+   ],
+   "related": [],
+   "searchText": "art. 34 personal foul — foul personal kontak ilegal dengan lawan: mendorong, menahan, memukul, menghalangi, hand-checking berlebihan, dsb. penalti: throw-in atau free throw bila shooting/bonus. foul ofensif (team control): tidak ada free throw untuk lawan, bola untuk lawan. bonus: team foul ke-5 per quarter → 2 ft untuk foul non-shooting berikutnya. foul",
+   "sections": [],
+   "signal": "Sinyal: kepalan ke atas, lalu sinyal jenis kontak.",
+   "source": null,
+   "summary": "Kontak ilegal dengan lawan: mendorong, menahan, memukul, menghalangi, hand-checking berlebihan, dsb. Penalti: throw-in atau free throw bila shooting/bonus.",
+   "title": "Personal Foul — Foul Personal",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 35",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-35",
+   "isNew": false,
+   "keys": [
+    "Kedua foul dicatat sebagai personal (atau jenis sesuai).",
+    "Bila salah satu flagrant/disruptive, penalti khusus dapat mengubah restart — cek special situations."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Laporkan kedua nomor.",
+    "Restart sesuai kontrol bola saat foul terjadi."
+   ],
+   "related": [],
+   "searchText": "art. 35 double foul — foul ganda dua lawan saling foul kira-kira bersamaan. tidak ada free throw; permainan dilanjutkan dari titik interupsi (possession tim yang mengontrol / alternating possession). kedua foul dicatat sebagai personal (atau jenis sesuai). bila salah satu flagrant/disruptive, penalti khusus dapat mengubah restart — cek special situations. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Dua lawan saling foul kira-kira bersamaan. Tidak ada free throw; permainan dilanjutkan dari titik interupsi (possession tim yang mengontrol / alternating possession).",
+   "title": "Double Foul — Foul Ganda",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 36",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "3x3: technical foul tetap 1 FT, tanpa pembagian Category 1/2 pada Interpretations 2026.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-36",
+   "isNew": true,
+   "keys": [
+    "Kata kunci: sanksi technical foul · technical foul 5x5 · hukuman technical · sanksi unsportsmanlike · unsportman.",
+    "Category 1 (perilaku): tidak hormat ke wasit/commissioner/table/lawan/bangku, bahasa/gestur memprovokasi penonton, baiting/taunting/provoking termasuk kontak ringan tangan/lengan/badan/bola yang belum mencapai flagrant/disqualifying, tangan dekat mata lawan, ayunan siku berlebihan tanpa kontak, faking/flopping. MENGHITUNG ke game disqualification.",
+    "Category 2 (delay/administratif): sengaja menyentuh bola setelah masuk, menghalangi throw-in/free throw agar tidak segera dilakukan, terlambat masuk lapangan di awal pertandingan/babak kedua, bergelantungan di ring, defensive goaltending pada free throw terakhir (tim penyerang diberi 1 poin, lalu penalti technical). TIDAK menghitung ke game disqualification.",
+    "Sanksi kedua kategori sama: 1 free throw untuk lawan, dieksekusi SEGERA mendahului penalti foul lain. Lalu permainan dilanjutkan tim yang menguasai/berhak atas bola saat technical terjadi, dari tempat permainan terhenti; bila tidak ada tim yang menguasai/berhak, jump ball situation; setelah gol/free throw terakhir yang sah, throw-in dari belakang end line; sebelum kuarter pertama, tetap jump ball pembuka di centre circle.",
+    "Technical pemain (kategori apa pun) dihitung foul pemain + 1 team foul, termasuk ke batas 5 foul. Technical dari bangku selalu Category 1, dibebankan ke head coach dan TIDAK dihitung team foul: marking C (perilaku pribadi head coach), B (bangku), BD (anggota delegasi pendamping).",
+    "Game disqualification pemain: 2× Category 1, 2× flagrant, atau 1 Category 1 + 1 flagrant — hanya foul terakhir yang dipenalti, tanpa penalti tambahan. Head coach ter-diskualifikasi oleh 2 technical C, atau 3 technical Category 1 bangku (semuanya B/BD, atau salah satunya C). Marking T: Category 1 dilingkari, Category 2 tidak; jumlah FT ditulis di samping huruf."
+   ],
+   "keywords": [
+    "sanksi technical foul",
+    "technical foul 5x5",
+    "hukuman technical",
+    "sanksi unsportsmanlike",
+    "unsportman."
+   ],
+   "procedure": [
+    "Bentuk T dengan tangan; tentukan kategori sebelum melapor.",
+    "Laporkan: nomor, 'technical category 1/2', 1 FT segera.",
+    "Setelah FT, restart sesuai hak possession saat technical terjadi (lihat poin kunci).",
+    "Meja mencatat marking T (dilingkari hanya Category 1) + angka FT; GD bila disqualification."
+   ],
+   "related": [],
+   "searchText": "art. 36 technical foul — technical foul kategori 1 & 2 baru 2026: technical foul dibagi category 1 (perilaku serius: tidak hormat, provokasi, flopping, ayunan siku tanpa kontak, dll. — menghitung ke game disqualification) dan category 2 (administratif/delay: menyentuh bola setelah gol, menunda throw-in, bergelantungan di ring, goaltending ft terakhir — tidak menghitung). kata kunci: sanksi technical foul · technical foul 5x5 · hukuman technical · sanksi unsportsmanlike · unsportman. category 1 (perilaku): tidak hormat ke wasit/commissioner/table/lawan/bangku, bahasa/gestur memprovokasi penonton, baiting/taunting/provoking termasuk kontak ringan tangan/lengan/badan/bola yang belum mencapai flagrant/disqualifying, tangan dekat mata lawan, ayunan siku berlebihan tanpa kontak, faking/flopping. menghitung ke game disqualification. category 2 (delay/administratif): sengaja menyentuh bola setelah masuk, menghalangi throw-in/free throw agar tidak segera dilakukan, terlambat masuk lapangan di awal pertandingan/babak kedua, bergelantungan di ring, defensive goaltending pada free throw terakhir (tim penyerang diberi 1 poin, lalu penalti technical). tidak menghitung ke game disqualification. sanksi kedua kategori sama: 1 free throw untuk lawan, dieksekusi segera mendahului penalti foul lain. lalu permainan dilanjutkan tim yang menguasai/berhak atas bola saat technical terjadi, dari tempat permainan terhenti; bila tidak ada tim yang menguasai/berhak, jump ball situation; setelah gol/free throw terakhir yang sah, throw-in dari belakang end line; sebelum kuarter pertama, tetap jump ball pembuka di centre circle. technical pemain (kategori apa pun) dihitung foul pemain + 1 team foul, termasuk ke batas 5 foul. technical dari bangku selalu category 1, dibebankan ke head coach dan tidak dihitung team foul: marking c (perilaku pribadi head coach), b (bangku), bd (anggota delegasi pendamping). game disqualification pemain: 2× category 1, 2× flagrant, atau 1 category 1 + 1 flagrant — hanya foul terakhir yang dipenalti, tanpa penalti tambahan. head coach ter-diskualifikasi oleh 2 technical c, atau 3 technical category 1 bangku (semuanya b/bd, atau salah satunya c). marking t: category 1 dilingkari, category 2 tidak; jumlah ft ditulis di samping huruf. foul",
+   "sections": [],
+   "signal": "Sinyal T (telapak membentuk T).",
+   "source": null,
+   "summary": "BARU 2026: technical foul dibagi Category 1 (perilaku serius: tidak hormat, provokasi, flopping, ayunan siku tanpa kontak, dll. — MENGHITUNG ke game disqualification) dan Category 2 (administratif/delay: menyentuh bola setelah gol, menunda throw-in, bergelantungan di ring, goaltending FT terakhir — TIDAK menghitung).",
+   "title": "Technical Foul — Technical Foul Kategori 1 & 2",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 37",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "3x3 masih memakai unsportsmanlike foul (Art. 37 versi 3x3), bukan disruptive.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-37",
+   "isNew": true,
+   "keys": [
+    "Kata kunci: disruptive foul sanksi · sanksi unsportsmanlike · unsportman · sanksi technical foul.",
+    "Kriteria: kontak yang tidak perlu tanpa usaha sah memainkan bola untuk menghentikan transisi/fast break (sampai act of shooting dimulai), menghentikan game/shot clock di akhir kuarter/overtime, atau kontak dari belakang/samping pada pemain yang menuju ring tanpa defender di antaranya (menguasai bola, berusaha menguasai, atau menerima operan; sampai act of shooting dimulai).",
+    "Sanksi: tidak shooting = 2 free throw; shooting dan gol masuk = gol dihitung + 1 FT; shooting gagal = 2 atau 3 FT sesuai area tembakan. Dilanjutkan throw-in dari throw-in line frontcourt tim yang difoul, di seberang meja scorer, shot clock 14 detik.",
+    "Dihitung foul pemain + 1 team foul (termasuk batas 5 foul), TIDAK menghitung ke game disqualification. Marking scoresheet: DI + jumlah FT, tanpa lingkaran."
+   ],
+   "keywords": [
+    "disruptive foul sanksi",
+    "sanksi unsportsmanlike",
+    "unsportman",
+    "sanksi technical foul."
+   ],
+   "procedure": [
+    "Tiup, sinyal disruptive foul baru (Appendix A 2026).",
+    "Laporkan nomor + 'disruptive' + jumlah FT + throw-in frontcourt (shot clock 14).",
+    "Jangan sebut unsportsmanlike untuk 5x5 edisi 2026."
+   ],
+   "related": [],
+   "searchText": "art. 37 disruptive foul — foul mengganggu (baru 2026) baru 2026 menggantikan sebagian unsportsmanlike: kontak ilegal yang mengganggu jalannya permainan dan merugikan lawan, tanpa tingkat keseriusan flagrant — mis. foul taktis menghentikan fast break, kontak untuk menghentikan clock di akhir quarter, kontak dari belakang/samping pada pemain menuju ring tanpa defender di depan. kata kunci: disruptive foul sanksi · sanksi unsportsmanlike · unsportman · sanksi technical foul. kriteria: kontak yang tidak perlu tanpa usaha sah memainkan bola untuk menghentikan transisi/fast break (sampai act of shooting dimulai), menghentikan game/shot clock di akhir kuarter/overtime, atau kontak dari belakang/samping pada pemain yang menuju ring tanpa defender di antaranya (menguasai bola, berusaha menguasai, atau menerima operan; sampai act of shooting dimulai). sanksi: tidak shooting = 2 free throw; shooting dan gol masuk = gol dihitung + 1 ft; shooting gagal = 2 atau 3 ft sesuai area tembakan. dilanjutkan throw-in dari throw-in line frontcourt tim yang difoul, di seberang meja scorer, shot clock 14 detik. dihitung foul pemain + 1 team foul (termasuk batas 5 foul), tidak menghitung ke game disqualification. marking scoresheet: di + jumlah ft, tanpa lingkaran. foul",
+   "sections": [],
+   "signal": "Sinyal baru Appendix A 2026 — latih bersama crew sebelum musim.",
+   "source": null,
+   "summary": "BARU 2026 menggantikan sebagian unsportsmanlike: kontak ilegal yang mengganggu jalannya permainan dan merugikan lawan, tanpa tingkat keseriusan flagrant — mis. foul taktis menghentikan fast break, kontak untuk menghentikan clock di akhir quarter, kontak dari belakang/samping pada pemain menuju ring tanpa defender di depan.",
+   "title": "Disruptive Foul — Foul Mengganggu (Baru 2026)",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 38",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "Di 3x3 padanannya masih unsportsmanlike/disqualifying foul.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-38",
+   "isNew": true,
+   "keys": [
+    "Kata kunci: flagrant foul sanksi · sanksi unsportsmanlike · unsportman · sanksi technical foul.",
+    "Kriteria: bukan legitimate basketball play terhadap lawan (dengan/tanpa bola), tindakan reckless/violent/dangerous yang menyebabkan atau dapat menyebabkan cedera, atau kontak keras berlebihan saat berusaha memainkan bola/lawan.",
+    "Sanksi sama seperti disruptive: tidak shooting = 2 FT; shooting gol masuk = gol + 1 FT; shooting gagal = 2 atau 3 FT; dilanjutkan throw-in dari throw-in line frontcourt di seberang meja scorer (shot clock 14 detik); sebelum kuarter pertama dilanjutkan jump ball di centre circle.",
+    "Dihitung foul pemain + 1 team foul dan MENGHITUNG ke game disqualification: 2× flagrant, 2× Category 1 technical, atau 1 flagrant + 1 Category 1 = keluar sisa pertandingan, hanya foul terakhir dipenalti. Marking FL dilingkari + jumlah FT; GD untuk disqualification.",
+    "Pembeda: disqualifying foul adalah kategori tersendiri yang lebih berat — pelaku langsung meninggalkan permainan — jangan dicampur dengan flagrant."
+   ],
+   "keywords": [
+    "flagrant foul sanksi",
+    "sanksi unsportsmanlike",
+    "unsportman",
+    "sanksi technical foul."
+   ],
+   "procedure": [
+    "Tiup tegas, pisahkan pemain, sinyal flagrant.",
+    "Laporkan nomor + 'flagrant' + FT + throw-in frontcourt.",
+    "Bila kombinasi disqualification tercapai, pemain keluar untuk sisa pertandingan."
+   ],
+   "related": [],
+   "searchText": "art. 38 flagrant foul — foul flagrant (baru 2026) baru 2026: kontak ilegal yang melanggar semangat sportivitas/fair play dan lebih serius dari personal/disruptive — bukan permainan basket yang sah, sembrono/berbahaya, atau kontak berlebihan. kata kunci: flagrant foul sanksi · sanksi unsportsmanlike · unsportman · sanksi technical foul. kriteria: bukan legitimate basketball play terhadap lawan (dengan/tanpa bola), tindakan reckless/violent/dangerous yang menyebabkan atau dapat menyebabkan cedera, atau kontak keras berlebihan saat berusaha memainkan bola/lawan. sanksi sama seperti disruptive: tidak shooting = 2 ft; shooting gol masuk = gol + 1 ft; shooting gagal = 2 atau 3 ft; dilanjutkan throw-in dari throw-in line frontcourt di seberang meja scorer (shot clock 14 detik); sebelum kuarter pertama dilanjutkan jump ball di centre circle. dihitung foul pemain + 1 team foul dan menghitung ke game disqualification: 2× flagrant, 2× category 1 technical, atau 1 flagrant + 1 category 1 = keluar sisa pertandingan, hanya foul terakhir dipenalti. marking fl dilingkari + jumlah ft; gd untuk disqualification. pembeda: disqualifying foul adalah kategori tersendiri yang lebih berat — pelaku langsung meninggalkan permainan — jangan dicampur dengan flagrant. foul",
+   "sections": [],
+   "signal": "Sinyal baru Appendix A 2026 untuk flagrant foul.",
+   "source": null,
+   "summary": "BARU 2026: kontak ilegal yang melanggar semangat sportivitas/fair play dan lebih serius dari personal/disruptive — bukan permainan basket yang sah, sembrono/berbahaya, atau kontak berlebihan.",
+   "title": "Flagrant Foul — Foul Flagrant (Baru 2026)",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 39",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-39",
+   "isNew": false,
+   "keys": [
+    "Hanya pelatih kepala/asisten pertama yang boleh masuk membantu menenangkan.",
+    "Penalti free throw/possession mengikuti foul yang mendahului dan disqualifying foul yang dicatat."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hentikan clock, pisahkan, amati nomor yang terlibat.",
+    "Crew conference, laporkan berurutan, kelola restart dari special situations."
+   ],
+   "related": [],
+   "searchText": "art. 39 fighting — perkelahian perkelahian dan meninggalkan bangku saat perkelahian: pelaku didiskualifikasi; pelatih/asisten yang meninggalkan area bangku untuk ikut campur juga didiskualifikasi (kecuali membantu wasit memulihkan ketertiban). hanya pelatih kepala/asisten pertama yang boleh masuk membantu menenangkan. penalti free throw/possession mengikuti foul yang mendahului dan disqualifying foul yang dicatat. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Perkelahian dan meninggalkan bangku saat perkelahian: pelaku didiskualifikasi; pelatih/asisten yang meninggalkan area bangku untuk ikut campur juga didiskualifikasi (kecuali membantu wasit memulihkan ketertiban).",
+   "title": "Fighting — Perkelahian",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 40",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "3x3: tidak ada fouled out karena jumlah personal foul; 2 unsportsmanlike = disqualified.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-40",
+   "isNew": true,
+   "keys": [
+    "Disruptive dan Cat 2 tidak pernah memicu game disqualification sendiri.",
+    "Pemain disqualified meninggalkan area bangku/ruang ganti sesuai aturan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Beri tahu pelatih, beri waktu substitusi (30 detik).",
+    "Pastikan marking GD di scoresheet."
+   ],
+   "related": [],
+   "searchText": "art. 40 player's 5 fouls and coach disqualification — 5 foul & diskualifikasi pelatih pemain dengan 5 foul harus keluar (fouled out). game disqualification 2026: 2 cat 1 technical, 2 flagrant, atau 1+1. pelatih didiskualifikasi pada kombinasi technical bangku/pribadi yang ditentukan. disruptive dan cat 2 tidak pernah memicu game disqualification sendiri. pemain disqualified meninggalkan area bangku/ruang ganti sesuai aturan. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Pemain dengan 5 foul harus keluar (fouled out). Game disqualification 2026: 2 Cat 1 technical, 2 flagrant, atau 1+1. Pelatih didiskualifikasi pada kombinasi technical bangku/pribadi yang ditentukan.",
+   "title": "Player's 5 Fouls and Coach Disqualification — 5 Foul & Diskualifikasi Pelatih",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 41",
+   "category": "Penalti & Free Throw",
+   "diagram": null,
+   "diff": "3x3: team foul 7–9 = 2 FT, 10+ = 2 FT + possession; tidak reset per quarter.",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-41",
+   "isNew": false,
+   "keys": [
+    "Foul ofensif/team control tidak memberi FT walau bonus.",
+    "Technical/disruptive/flagrant punya penalti sendiri."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Meja menunjukkan penanda bonus; wasit mengonfirmasi.",
+    "Umumkan 'bonus' ke crew saat team foul ke-4 tercatat."
+   ],
+   "related": [],
+   "searchText": "art. 41 team fouls: penalty — bonus team foul team foul dihitung per quarter; mulai foul tim ke-5 dalam quarter, foul personal non-shooting berikutnya dihukum 2 free throw (bonus). extra period meneruskan hitungan quarter 4. foul ofensif/team control tidak memberi ft walau bonus. technical/disruptive/flagrant punya penalti sendiri. penalti & free throw",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Team foul dihitung per quarter; mulai foul tim ke-5 dalam quarter, foul personal non-shooting berikutnya dihukum 2 free throw (bonus). Extra period meneruskan hitungan quarter 4.",
+   "title": "Team Fouls: Penalty — Bonus Team Foul",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 42",
+   "category": "Penalti & Free Throw",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-42",
+   "isNew": false,
+   "keys": [
+    "Prinsip: catat urutan kejadian, batalkan penalti setara, laksanakan sisanya.",
+    "Throw-in frontcourt dari penalti terakhir yang memberi possession."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Crew conference sebelum melapor bila ragu.",
+    "Laporkan satu per satu ke meja, jangan digabung."
+   ],
+   "related": [],
+   "searchText": "art. 42 special situations — situasi khusus urutan penalti bila beberapa foul terjadi pada periode clock berhenti yang sama: penalti yang sama saling meniadakan, sisanya dilaksanakan berurutan; possession terakhir menentukan restart. prinsip: catat urutan kejadian, batalkan penalti setara, laksanakan sisanya. throw-in frontcourt dari penalti terakhir yang memberi possession. penalti & free throw",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Urutan penalti bila beberapa foul terjadi pada periode clock berhenti yang sama: penalti yang sama saling meniadakan, sisanya dilaksanakan berurutan; possession terakhir menentukan restart.",
+   "title": "Special Situations — Situasi Khusus",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 43",
+   "category": "Penalti & Free Throw",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-43",
+   "isNew": false,
+   "keys": [
+    "Penembak adalah pemain yang difoul (kecuali technical: pemain mana pun di lapangan).",
+    "Pelanggaran defender pada FT terakhir yang gagal → FT tambahan; pelanggaran penyerang → bola lawan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Kelola lane, serahkan bola, hitung 5 detik.",
+    "Sinyal hasil dan jumlah FT tersisa."
+   ],
+   "related": [],
+   "searchText": "art. 43 free throws — lemparan bebas prosedur free throw: penembak di belakang garis, 5 detik, pemain lane masuk setelah bola lepas/menyentuh ring sesuai posisi, pelanggaran berakibat pengulangan/pembatalan/possession. penembak adalah pemain yang difoul (kecuali technical: pemain mana pun di lapangan). pelanggaran defender pada ft terakhir yang gagal → ft tambahan; pelanggaran penyerang → bola lawan. penalti & free throw",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Prosedur free throw: penembak di belakang garis, 5 detik, pemain lane masuk setelah bola lepas/menyentuh ring sesuai posisi, pelanggaran berakibat pengulangan/pembatalan/possession.",
+   "title": "Free Throws — Lemparan Bebas",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 44",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-44",
+   "isNew": false,
+   "keys": [
+    "Koreksi umumnya sebelum bola hidup berikutnya setelah clock berjalan, sesuai jenis kesalahan.",
+    "Kesalahan skor/foul dapat dikoreksi kapan pun sebelum scoresheet ditandatangani crew chief."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hentikan permainan pada momen pertama yang aman.",
+    "Crew chief memutuskan, jelaskan ke kedua pelatih."
+   ],
+   "related": [],
+   "searchText": "art. 44 correctable errors — kesalahan yang dapat dikoreksi kesalahan meja/wasit tertentu (ft diberikan ke pemain salah, poin salah catat, foul salah pemain, clock salah) dapat dikoreksi dalam batas waktu yang ditentukan. koreksi umumnya sebelum bola hidup berikutnya setelah clock berjalan, sesuai jenis kesalahan. kesalahan skor/foul dapat dikoreksi kapan pun sebelum scoresheet ditandatangani crew chief. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kesalahan meja/wasit tertentu (FT diberikan ke pemain salah, poin salah catat, foul salah pemain, clock salah) dapat dikoreksi dalam batas waktu yang ditentukan.",
+   "title": "Correctable Errors — Kesalahan yang Dapat Dikoreksi",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 45",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-45",
+   "isNew": false,
+   "keys": [
+    "Perubahan Appendix 2026 terkait petugas/IRS — cek penugasan kompetisi.",
+    "Tidak ada petugas yang boleh bertaruh/berkepentingan pada hasil."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Perkenalkan crew ke meja, sepakati sinyal komunikasi."
+   ],
+   "related": [],
+   "searchText": "art. 45 referees, table officials and commissioner — petugas pertandingan crew wasit (crew chief + umpire), scorer, assistant scorer, timer, shot clock operator, dan commissioner bila ditunjuk; semua harus netral dan kompeten. perubahan appendix 2026 terkait petugas/irs — cek penugasan kompetisi. tidak ada petugas yang boleh bertaruh/berkepentingan pada hasil. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Crew wasit (crew chief + umpire), scorer, assistant scorer, timer, shot clock operator, dan commissioner bila ditunjuk; semua harus netral dan kompeten.",
+   "title": "Referees, Table Officials and Commissioner — Petugas Pertandingan",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 46",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-46",
+   "isNew": false,
+   "keys": [
+    "Crew chief menandatangani scoresheet mengakhiri pertandingan (kecuali protest).",
+    "Keputusan akhir pada perbedaan pendapat crew."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Pimpin pre-game conference.",
+    "Periksa scoresheet sebelum tip-off dan setelah pertandingan."
+   ],
+   "related": [],
+   "searchText": "art. 46 crew chief: duties and powers — crew chief crew chief memeriksa peralatan, menyetujui scoresheet, memutuskan hal yang tidak diatur, dan berwenang memutuskan sengketa antar-wasit serta forfeit. crew chief menandatangani scoresheet mengakhiri pertandingan (kecuali protest). keputusan akhir pada perbedaan pendapat crew. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Crew chief memeriksa peralatan, menyetujui scoresheet, memutuskan hal yang tidak diatur, dan berwenang memutuskan sengketa antar-wasit serta forfeit.",
+   "title": "Crew Chief: Duties and Powers — Crew Chief",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 47",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-47",
+   "isNew": false,
+   "keys": [
+    "Keputusan wasit final dan tidak dapat diganggu gugat di lapangan.",
+    "Wasit boleh berkonsultasi crew/IRS sesuai Appendix F."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Gunakan sinyal resmi, komunikasi singkat dan tegas.",
+    "Kelola emosi pemain/pelatih dengan peringatan proporsional."
+   ],
+   "related": [],
+   "searchText": "art. 47 referees: duties and powers — tugas & wewenang wasit wasit menegakkan aturan, memberi penalti, menghentikan permainan untuk cedera/keamanan, dan berwenang atas pemain/bangku sejak tiba sampai meninggalkan venue. keputusan wasit final dan tidak dapat diganggu gugat di lapangan. wasit boleh berkonsultasi crew/irs sesuai appendix f. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Wasit menegakkan aturan, memberi penalti, menghentikan permainan untuk cedera/keamanan, dan berwenang atas pemain/bangku sejak tiba sampai meninggalkan venue.",
+   "title": "Referees: Duties and Powers — Tugas & Wewenang Wasit",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 48",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-48",
+   "isNew": true,
+   "keys": [
+    "Marking baru 2026: DI (disruptive), FL (flagrant), marking technical per kategori.",
+    "Scorer memberi sinyal bunyi untuk substitusi/time-out/akhir periode sesuai tugas."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Konfirmasi marking DI/FL/Cat 1-2 dengan scorer sebelum pertandingan."
+   ],
+   "related": [],
+   "searchText": "art. 48 scorer and assistant scorer — scorer scorer mencatat poin, foul, time-out, substitusi, possession arrow, dan memberi tahu wasit saat bonus/5 foul/disqualification; assistant scorer mengoperasikan papan skor/foul marker. marking baru 2026: di (disruptive), fl (flagrant), marking technical per kategori. scorer memberi sinyal bunyi untuk substitusi/time-out/akhir periode sesuai tugas. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Scorer mencatat poin, foul, time-out, substitusi, possession arrow, dan memberi tahu wasit saat bonus/5 foul/disqualification; assistant scorer mengoperasikan papan skor/foul marker.",
+   "title": "Scorer and Assistant Scorer — Scorer",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 49",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-49",
+   "isNew": false,
+   "keys": [
+    "Clock berhenti/berjalan sesuai sinyal wasit dan aturan bola hidup.",
+    "Kesalahan clock dikoreksi lewat Art. 44."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Sepakati sinyal berhenti/jalan clock dengan timer."
+   ],
+   "related": [],
+   "searchText": "art. 49 timer — timer timer mengoperasikan game clock, mengukur time-out dan jeda, serta memberi sinyal akhir periode. clock berhenti/berjalan sesuai sinyal wasit dan aturan bola hidup. kesalahan clock dikoreksi lewat art. 44. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Timer mengoperasikan game clock, mengukur time-out dan jeda, serta memberi sinyal akhir periode.",
+   "title": "Timer — Timer",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 50",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-art-50",
+   "isNew": false,
+   "keys": [
+    "Reset tidak dilakukan pada tembakan yang tidak menyentuh ring dan penguasaan tidak berubah.",
+    "Buzzer shot clock tidak otomatis menghentikan permainan bila tim lawan segera mengontrol bola."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Koordinasi reset 14 detik di frontcourt.",
+    "Beri isyarat bila operator ragu."
+   ],
+   "related": [],
+   "searchText": "art. 50 shot clock operator — operator shot clock operator menjalankan shot clock 24/14 detik, reset sesuai art. 29, dan memberi sinyal buzzer saat shot clock habis. reset tidak dilakukan pada tembakan yang tidak menyentuh ring dan penguasaan tidak berubah. buzzer shot clock tidak otomatis menghentikan permainan bila tim lawan segera mengontrol bola. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Operator menjalankan shot clock 24/14 detik, reset sesuai Art. 29, dan memberi sinyal buzzer saat shot clock habis.",
+   "title": "Shot Clock Operator — Operator Shot Clock",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix A",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-a",
+   "isNew": true,
+   "keys": [
+    "Sinyal baru 2026 wajib dilatih crew agar laporan ke meja tidak ambigu.",
+    "Urutan laporan: stop clock → nomor → jenis foul → penalti."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Latih sinyal di pre-game; gunakan urutan yang sama setiap laporan."
+   ],
+   "related": [],
+   "searchText": "appendix a referees' signals — sinyal wasit katalog sinyal resmi: clock, skor, violation, foul, penalti, nomor pemain, arah possession — termasuk sinyal baru 2026 untuk disruptive/flagrant dan kategori technical. sinyal baru 2026 wajib dilatih crew agar laporan ke meja tidak ambigu. urutan laporan: stop clock → nomor → jenis foul → penalti. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Katalog sinyal resmi: clock, skor, violation, foul, penalti, nomor pemain, arah possession — termasuk sinyal baru 2026 untuk disruptive/flagrant dan kategori technical.",
+   "title": "Referees' Signals — Sinyal Wasit",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix B",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-b",
+   "isNew": true,
+   "keys": [
+    "Perubahan marking 2026: DI, FL, dan penanda game disqualification.",
+    "Scoresheet resmi adalah dokumen hasil pertandingan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa scoresheet sebelum tip-off, half-time, dan akhir.",
+    "Koreksi kesalahan sebelum ditandatangani."
+   ],
+   "related": [],
+   "searchText": "appendix b the scoresheet — scoresheet cara mengisi scoresheet: roster, starting five, poin per quarter, foul (termasuk di/fl dan technical per kategori), time-out, tanda tangan kapten/pelatih/crew chief. perubahan marking 2026: di, fl, dan penanda game disqualification. scoresheet resmi adalah dokumen hasil pertandingan. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Cara mengisi scoresheet: roster, starting five, poin per quarter, foul (termasuk DI/FL dan technical per kategori), time-out, tanda tangan kapten/pelatih/crew chief.",
+   "title": "The Scoresheet — Scoresheet",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix C",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-c",
+   "isNew": false,
+   "keys": [
+    "Berlaku untuk turnamen/kompetisi, bukan keputusan di lapangan.",
+    "Forfeit/default berdampak poin klasemen."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Serahkan hasil akurat ke penyelenggara."
+   ],
+   "related": [],
+   "searchText": "appendix c classification of teams — klasifikasi tim penentuan peringkat: poin klasemen (menang 2, kalah 1, forfeit 0), head-to-head, selisih poin, poin memasukkan, sesuai urutan tie-break. berlaku untuk turnamen/kompetisi, bukan keputusan di lapangan. forfeit/default berdampak poin klasemen. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Penentuan peringkat: poin klasemen (menang 2, kalah 1, forfeit 0), head-to-head, selisih poin, poin memasukkan, sesuai urutan tie-break.",
+   "title": "Classification of Teams — Klasifikasi Tim",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix D",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-d",
+   "isNew": true,
+   "keys": [
+    "Perubahan prosedural 2026 — cek tenggat kompetisi.",
+    "Keputusan judgement wasit tidak dapat diprotest."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Catat waktu dan isi protest, teruskan ke penyelenggara."
+   ],
+   "related": [],
+   "searchText": "appendix d protest procedure — prosedur protest protest atas kesalahan penerapan aturan: kapten menandatangani scoresheet dengan catatan protest segera setelah pertandingan, dilanjutkan laporan tertulis dan deposit sesuai regulasi. perubahan prosedural 2026 — cek tenggat kompetisi. keputusan judgement wasit tidak dapat diprotest. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Protest atas kesalahan penerapan aturan: kapten menandatangani scoresheet dengan catatan protest segera setelah pertandingan, dilanjutkan laporan tertulis dan deposit sesuai regulasi.",
+   "title": "Protest Procedure — Prosedur Protest",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix E",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-e",
+   "isNew": false,
+   "keys": [
+    "Tidak berlaku bila kompetisi tidak mengadopsinya.",
+    "Umumkan ke kedua pelatih sebelum pertandingan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Koordinasi dengan meja dan broadcaster."
+   ],
+   "related": [],
+   "searchText": "appendix e media time-outs — media time-out media time-out pada kompetisi yang menyiarkan pertandingan: durasi dan penempatan menggantikan/menambah time-out tim sesuai regulasi kompetisi. tidak berlaku bila kompetisi tidak mengadopsinya. umumkan ke kedua pelatih sebelum pertandingan. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Media time-out pada kompetisi yang menyiarkan pertandingan: durasi dan penempatan menggantikan/menambah time-out tim sesuai regulasi kompetisi.",
+   "title": "Media Time-outs — Media Time-out",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Appendix F",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": "3x3 memakai challenge system tersendiri pada kompetisi resmi (video review terbatas).",
+   "examples": [],
+   "format": "5x5",
+   "id": "5x5-appendix-f",
+   "isNew": true,
+   "keys": [
+    "Challenge hanya pada situasi yang dapat ditinjau dan dalam batas waktu/permintaan.",
+    "Keputusan setelah review adalah final; penalti disesuaikan hasil review."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tentukan dulu keputusan di lapangan, lalu review.",
+    "Umumkan hasil review ke meja dan kedua pelatih."
+   ],
+   "related": [],
+   "searchText": "appendix f instant replay system (irs) & head coach's challenge irs untuk meninjau situasi tertentu (tembakan akhir periode, 2 vs 3 poin, foul upgrade/downgrade disruptive-flagrant, dll.) dan head coach's challenge sesuai syarat kompetisi 2026. challenge hanya pada situasi yang dapat ditinjau dan dalam batas waktu/permintaan. keputusan setelah review adalah final; penalti disesuaikan hasil review. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "IRS untuk meninjau situasi tertentu (tembakan akhir periode, 2 vs 3 poin, foul upgrade/downgrade disruptive-flagrant, dll.) dan Head Coach's Challenge sesuai syarat kompetisi 2026.",
+   "title": "Instant Replay System (IRS) & Head Coach's Challenge",
+   "version": "OBR 2026 v1.1"
+  },
+  {
+   "article": "Art. 1",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": "5x5: 4×10 menit, dua ring, skor tertinggi menang.",
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-1",
+   "isNew": false,
+   "keys": [
+    "Tidak ada pergantian ring.",
+    "Aturan 5x5 berlaku untuk situasi yang tidak diatur khusus 3x3."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Pastikan kedua tim paham target 21 poin."
+   ],
+   "related": [],
+   "searchText": "art. 1 definitions — definisi 3x3 dua tim 3 pemain di lapangan menyerang dan menjaga ring yang sama; pemenang mencapai 21 poin atau unggul saat 10 menit berakhir. tidak ada pergantian ring. aturan 5x5 berlaku untuk situasi yang tidak diatur khusus 3x3. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Dua tim 3 pemain di lapangan menyerang dan menjaga ring yang sama; pemenang mencapai 21 poin atau unggul saat 10 menit berakhir.",
+   "title": "Definitions — Definisi 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 2",
+   "category": "Lapangan & Peralatan",
+   "diagram": null,
+   "diff": "5x5: 28×15 m, dua ring, bola size 7/6 sesuai kategori.",
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-2",
+   "isNew": false,
+   "keys": [
+    "Ring 3,05 m.",
+    "Arc adalah garis 2 poin; kaki menyentuh arc = tembakan 1 poin."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa shot clock 12 detik dan papan skor team foul."
+   ],
+   "related": [],
+   "searchText": "art. 2 court and equipment — lapangan 3x3 lapangan 15 × 11 m dengan satu ring, garis arc (2 poin), garis free throw, area no-charge semi-circle, dan shot clock 12 detik. bola size 6 dengan berat size 7. ring 3,05 m. arc adalah garis 2 poin; kaki menyentuh arc = tembakan 1 poin. lapangan & peralatan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Lapangan 15 × 11 m dengan satu ring, garis arc (2 poin), garis free throw, area no-charge semi-circle, dan shot clock 12 detik. Bola size 6 dengan berat size 7.",
+   "title": "Court and Equipment — Lapangan 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 3",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-3",
+   "isNew": false,
+   "keys": [
+    "Tidak ada pelatih di area tim pada kompetisi resmi FIBA 3x3; coaching dari luar tidak diperbolehkan.",
+    "Pemain yang didiskualifikasi tidak diganti melebihi roster."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Cek roster 4 pemain dan seragam kontras."
+   ],
+   "related": [],
+   "searchText": "art. 3 teams — tim 3x3 tim terdiri 4 pemain: 3 di lapangan + 1 cadangan. pertandingan tidak dapat dimulai dengan kurang dari 3 pemain siap per tim. tidak ada pelatih di area tim pada kompetisi resmi fiba 3x3; coaching dari luar tidak diperbolehkan. pemain yang didiskualifikasi tidak diganti melebihi roster. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim terdiri 4 pemain: 3 di lapangan + 1 cadangan. Pertandingan tidak dapat dimulai dengan kurang dari 3 pemain siap per tim.",
+   "title": "Teams — Tim 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 4",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-4",
+   "isNew": false,
+   "keys": [
+    "Pemain berdarah harus diganti sampai aman.",
+    "Substitusi cedera saat dead ball."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa perlengkapan sebelum check-ball pertama."
+   ],
+   "related": [],
+   "searchText": "art. 4 players: equipment and injuries — perlengkapan pemain seragam, larangan benda berbahaya, dan penanganan cedera/darah mengikuti prinsip 5x5 yang disesuaikan. pemain berdarah harus diganti sampai aman. substitusi cedera saat dead ball. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Seragam, larangan benda berbahaya, dan penanganan cedera/darah mengikuti prinsip 5x5 yang disesuaikan.",
+   "title": "Players: Equipment and Injuries — Perlengkapan Pemain",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 6-7",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-6-7",
+   "isNew": false,
+   "keys": [
+    "Komunikasi dengan wasit oleh kapten saat dead ball.",
+    "Perilaku bangku tetap dapat kena technical foul."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tegaskan area cadangan sejak awal."
+   ],
+   "related": [],
+   "searchText": "art. 6-7 captain & bench — kapten dan bangku kapten mewakili tim; tidak ada pelatih yang mengarahkan dari bangku pada event resmi. pemain cadangan duduk di area substitusi. komunikasi dengan wasit oleh kapten saat dead ball. perilaku bangku tetap dapat kena technical foul. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kapten mewakili tim; tidak ada pelatih yang mengarahkan dari bangku pada event resmi. Pemain cadangan duduk di area substitusi.",
+   "title": "Captain & Bench — Kapten dan Bangku",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 8",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": "5x5: extra period 5 menit penuh.",
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-8",
+   "isNew": false,
+   "keys": [
+    "Clock berhenti pada dead ball dan free throw sesuai aturan 3x3.",
+    "Overtime dimulai check-ball untuk tim yang kalah coin toss awal (sesuai pilihan awal)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Umumkan skor target saat mendekati 21.",
+    "Di overtime tegaskan: pertama 2 poin menang."
+   ],
+   "related": [],
+   "searchText": "art. 8 playing time — 10 menit / 21 poin / overtime satu periode 10 menit; tim yang mencapai 21 poin langsung menang walau waktu belum habis. skor imbang → overtime, pemenang adalah tim pertama mencetak 2 poin. clock berhenti pada dead ball dan free throw sesuai aturan 3x3. overtime dimulai check-ball untuk tim yang kalah coin toss awal (sesuai pilihan awal). waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Satu periode 10 menit; tim yang mencapai 21 poin langsung menang walau waktu belum habis. Skor imbang → overtime, pemenang adalah tim pertama mencetak 2 poin.",
+   "title": "Playing Time — 10 Menit / 21 Poin / Overtime",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 9",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-9",
+   "isNew": false,
+   "keys": [
+    "Check-ball: defender mengoper bola ke penyerang di belakang arc di puncak lapangan.",
+    "Penyerang tidak boleh menembak sebelum check-ball selesai sah."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Lakukan coin toss di depan kedua kapten.",
+    "Posisikan check-ball di belakang arc, kaki penyerang tidak menyentuh arc."
+   ],
+   "related": [],
+   "searchText": "art. 9 beginning of the game — coin toss & check-ball awal coin toss menentukan possession pertama; pemenang toss memilih bola di awal pertandingan atau awal overtime. permainan dimulai check-ball di belakang arc. check-ball: defender mengoper bola ke penyerang di belakang arc di puncak lapangan. penyerang tidak boleh menembak sebelum check-ball selesai sah. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Coin toss menentukan possession pertama; pemenang toss memilih bola di awal pertandingan atau awal overtime. Permainan dimulai check-ball di belakang arc.",
+   "title": "Beginning of the Game — Coin Toss & Check-ball Awal",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 12",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-12",
+   "isNew": false,
+   "keys": [
+    "Jump ball hanya untuk memulai (diganti coin toss/check-ball).",
+    "Bola terjepit di ring → possession tim bertahan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tunjuk check-ball untuk tim bertahan."
+   ],
+   "related": [],
+   "searchText": "art. 12 possession & held ball — penguasaan situasi held ball diberikan ke tim bertahan. tidak ada alternating possession arrow seperti 5x5. jump ball hanya untuk memulai (diganti coin toss/check-ball). bola terjepit di ring → possession tim bertahan. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Situasi held ball diberikan ke tim bertahan. Tidak ada alternating possession arrow seperti 5x5.",
+   "title": "Possession & Held Ball — Penguasaan",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 13-14",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-13-14",
+   "isNew": false,
+   "keys": [
+    "Setelah rebound bertahan/steal, bola harus dibawa ke belakang arc sebelum menembak.",
+    "Tembakan sebelum clear = tidak sah, possession lawan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Amati posisi kaki terhadap arc saat clear."
+   ],
+   "related": [
+    "3x3-art-30-clear-ball"
+   ],
+   "searchText": "art. 13-14 how ball is played & control — memainkan bola prinsip dribble, operan, dan kontrol sama seperti 5x5, ditambah kewajiban clear ball setelah perubahan penguasaan. setelah rebound bertahan/steal, bola harus dibawa ke belakang arc sebelum menembak. tembakan sebelum clear = tidak sah, possession lawan. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Prinsip dribble, operan, dan kontrol sama seperti 5x5, ditambah kewajiban clear ball setelah perubahan penguasaan.",
+   "title": "How Ball is Played & Control — Memainkan Bola",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 15",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-15",
+   "isNew": false,
+   "keys": [
+    "Nilai tembakan ditentukan posisi kaki terhadap arc.",
+    "Team foul 10+ mengubah penalti menjadi 2 FT + possession."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tentukan posisi tembakan sebelum melapor jumlah FT."
+   ],
+   "related": [],
+   "searchText": "art. 15 act of shooting — gerakan menembak 3x3 foul pada penembak: di dalam arc 1 ft, di belakang arc 2 ft; gol sah ditambah 1 ft (atau 2 ft pada situasi team foul 7+ sesuai art. 41). nilai tembakan ditentukan posisi kaki terhadap arc. team foul 10+ mengubah penalti menjadi 2 ft + possession. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Foul pada penembak: di dalam arc 1 FT, di belakang arc 2 FT; gol sah ditambah 1 FT (atau 2 FT pada situasi team foul 7+ sesuai Art. 41).",
+   "title": "Act of Shooting — Gerakan Menembak 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 16",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-16",
+   "isNew": false,
+   "keys": [
+    "Kaki menyentuh arc → 1 poin.",
+    "Gol ke ring sendiri tidak sengaja dihitung 1 poin untuk lawan (sesuai situasi)."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Sinyal 1/2 poin dengan jelas ke scorer."
+   ],
+   "related": [],
+   "searchText": "art. 16 goal and its value — nilai skor 1/2 poin di dalam arc = 1 poin, di belakang arc = 2 poin, free throw = 1 poin. kaki menyentuh arc → 1 poin. gol ke ring sendiri tidak sengaja dihitung 1 poin untuk lawan (sesuai situasi). permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Di dalam arc = 1 poin, di belakang arc = 2 poin, free throw = 1 poin.",
+   "title": "Goal and Its Value — Nilai Skor 1/2 Poin",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 17",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-17",
+   "isNew": false,
+   "keys": [
+    "Setelah gol/free throw sah (kecuali technical/unsportsmanlike/team foul 10+), tim yang kemasukan mengambil bola di bawah ring dan membawanya ke belakang arc — bukan check-ball.",
+    "Pelanggaran check-ball (menembak langsung tanpa pertukaran sah) → possession lawan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Serahkan bola ke defender untuk dioper ke penyerang.",
+    "Shot clock 12 detik mulai saat penyerang mengontrol bola."
+   ],
+   "related": [
+    "3x3-art-30-clear-ball"
+   ],
+   "searchText": "art. 17 check-ball — restart di belakang arc setiap possession setelah dead ball dimulai check-ball: pertukaran bola antara defender dan penyerang di belakang arc di puncak lapangan. setelah gol/free throw sah (kecuali technical/unsportsmanlike/team foul 10+), tim yang kemasukan mengambil bola di bawah ring dan membawanya ke belakang arc — bukan check-ball. pelanggaran check-ball (menembak langsung tanpa pertukaran sah) → possession lawan. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Setiap possession setelah dead ball dimulai check-ball: pertukaran bola antara defender dan penyerang di belakang arc di puncak lapangan.",
+   "title": "Check-ball — Restart di Belakang Arc",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 18",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-18",
+   "isNew": false,
+   "keys": [
+    "Time-out tidak dapat diminta saat bola hidup.",
+    "Setelah time-out, possession sesuai hak sebelum time-out."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Akui permintaan pemain/kapten, hitung 30 detik."
+   ],
+   "related": [],
+   "searchText": "art. 18 time-out — 1×30 detik setiap tim 1 time-out 30 detik; diminta saat dead ball sebelum check-ball. ada juga tv/media time-out pada event tertentu. time-out tidak dapat diminta saat bola hidup. setelah time-out, possession sesuai hak sebelum time-out. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Setiap tim 1 time-out 30 detik; diminta saat dead ball sebelum check-ball. Ada juga TV/media time-out pada event tertentu.",
+   "title": "Time-out — 1×30 Detik",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 19",
+   "category": "Tim & Pemain",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-19",
+   "isNew": false,
+   "keys": [
+    "Tidak perlu melapor ke meja seperti 5x5, tetapi wasit harus menyadari pergantian.",
+    "Substitusi ilegal/delay dapat kena technical foul."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tahan check-ball sampai substitusi selesai."
+   ],
+   "related": [],
+   "searchText": "art. 19 substitution — substitusi 3x3 substitusi saat dead ball sebelum check-ball/free throw, di area substitusi di seberang meja; pemain masuk menyentuh pemain keluar. tidak perlu melapor ke meja seperti 5x5, tetapi wasit harus menyadari pergantian. substitusi ilegal/delay dapat kena technical foul. tim & pemain",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Substitusi saat dead ball sebelum check-ball/free throw, di area substitusi di seberang meja; pemain masuk menyentuh pemain keluar.",
+   "title": "Substitution — Substitusi 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 20-21",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-20-21",
+   "isNew": false,
+   "keys": [
+    "Skor dan klasifikasi mengikuti regulasi kompetisi 3x3.",
+    "Diskualifikasi pemain berdampak roster sisa pertandingan/event."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Dokumentasikan dan laporkan ke penyelenggara."
+   ],
+   "related": [],
+   "searchText": "art. 20-21 forfeit & default — forfeit/default 3x3 tim yang tidak siap dengan 3 pemain saat jadwal kalah forfeit; tim yang tinggal kurang dari 2 pemain siap kalah default, sesuai regulasi event. skor dan klasifikasi mengikuti regulasi kompetisi 3x3. diskualifikasi pemain berdampak roster sisa pertandingan/event. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim yang tidak siap dengan 3 pemain saat jadwal kalah forfeit; tim yang tinggal kurang dari 2 pemain siap kalah default, sesuai regulasi event.",
+   "title": "Forfeit & Default — Forfeit/Default 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 22-23",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-22-23",
+   "isNew": false,
+   "keys": [
+    "Tidak ada throw-in dari samping seperti 5x5.",
+    "Bola lewat atas backboard = out."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tunjuk check-ball, bukan titik throw-in."
+   ],
+   "related": [],
+   "searchText": "art. 22-23 violations & out-of-bounds violation memberi possession lawan lewat check-ball. bola out diberikan ke lawan tim yang terakhir menyentuh, restart check-ball. tidak ada throw-in dari samping seperti 5x5. bola lewat atas backboard = out. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Violation memberi possession lawan lewat check-ball. Bola out diberikan ke lawan tim yang terakhir menyentuh, restart check-ball.",
+   "title": "Violations & Out-of-bounds",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 24-25",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-24-25",
+   "isNew": false,
+   "keys": [
+    "Fumble bukan double dribble bila belum kontrol penuh.",
+    "Jatuh memegang bola lalu bangun = travelling."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Tiup, sinyal, check-ball lawan."
+   ],
+   "related": [],
+   "searchText": "art. 24-25 dribbling & travelling double dribble, travelling, pivot foot mengikuti prinsip 5x5 termasuk klarifikasi kontrol bola. fumble bukan double dribble bila belum kontrol penuh. jatuh memegang bola lalu bangun = travelling. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Double dribble, travelling, pivot foot mengikuti prinsip 5x5 termasuk klarifikasi kontrol bola.",
+   "title": "Dribbling & Travelling",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 26-28",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-26-28",
+   "isNew": false,
+   "keys": [
+    "Clear sah saat kedua kaki dan bola di belakang arc.",
+    "Menembak sebelum clear: gol batal, possession lawan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Peringatkan 'clear' secara verbal bila membantu."
+   ],
+   "related": [
+    "3x3-art-30-clear-ball"
+   ],
+   "searchText": "art. 26-28 3 seconds, closely guarded, clear ball 3 detik di paint dan closely guarded 5 detik berlaku; kewajiban clear ball ke belakang arc setelah rebound/steal adalah ciri khas 3x3. clear sah saat kedua kaki dan bola di belakang arc. menembak sebelum clear: gol batal, possession lawan. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "3 detik di paint dan closely guarded 5 detik berlaku; kewajiban clear ball ke belakang arc setelah rebound/steal adalah ciri khas 3x3.",
+   "title": "3 Seconds, Closely Guarded, Clear Ball",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 29",
+   "category": "Waktu & Shot Clock",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-29",
+   "isNew": false,
+   "keys": [
+    "Setelah offensive rebound, shot clock reset sesuai aturan event (12 detik pada full rules).",
+    "Buzzer tanpa tembakan sah = violation, check-ball lawan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Koordinasi operator shot clock 12 detik."
+   ],
+   "related": [],
+   "searchText": "art. 29 shot clock 12 detik tim harus melepaskan tembakan yang menyentuh ring dalam 12 detik; reset 12 detik pada penguasaan baru dan situasi yang ditentukan. setelah offensive rebound, shot clock reset sesuai aturan event (12 detik pada full rules). buzzer tanpa tembakan sah = violation, check-ball lawan. waktu & shot clock",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Tim harus melepaskan tembakan yang menyentuh ring dalam 12 detik; reset 12 detik pada penguasaan baru dan situasi yang ditentukan.",
+   "title": "Shot Clock 12 Detik",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 30",
+   "category": "Permainan",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-30",
+   "isNew": false,
+   "keys": [
+    "Setelah gol lawan: ambil bola di bawah ring, dribble/oper ke belakang arc; defender tidak boleh menghalangi di dalam no-charge semi-circle setelah gol.",
+    "Steal di luar no-charge semi-circle itu legal, tetapi tim yang steal wajib clear dulu; steal di dalam arc lalu langsung menembak = no-cleared ball, tidak sah.",
+    "Kata kunci: steal · steal ball · mencuri bola · rebut bola · di luar no-charge semi-circle · diluar no-charge · intercept · intersep."
+   ],
+   "keywords": [
+    "steal",
+    "steal ball",
+    "mencuri bola",
+    "rebut bola",
+    "di luar no-charge semi-circle",
+    "diluar no-charge",
+    "intercept",
+    "intersep."
+   ],
+   "procedure": [
+    "Amati clear sebelum mengakui gol."
+   ],
+   "related": [
+    "3x3-art-30-clear-ball"
+   ],
+   "searchText": "art. 30 change of possession — clear ball (art. 30.2) setelah gol, rebound bertahan, atau steal, bola harus dibawa/doper ke belakang arc sebelum tim baru boleh menembak. setelah gol lawan: ambil bola di bawah ring, dribble/oper ke belakang arc; defender tidak boleh menghalangi di dalam no-charge semi-circle setelah gol. steal di luar no-charge semi-circle itu legal, tetapi tim yang steal wajib clear dulu; steal di dalam arc lalu langsung menembak = no-cleared ball, tidak sah. kata kunci: steal · steal ball · mencuri bola · rebut bola · di luar no-charge semi-circle · diluar no-charge · intercept · intersep. permainan",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Setelah gol, rebound bertahan, atau steal, bola harus dibawa/doper ke belakang arc sebelum tim baru boleh menembak.",
+   "title": "Change of Possession — Clear Ball (Art. 30.2)",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 30 — Clear Ball",
+   "category": "Permainan",
+   "diagram": "clear-ball",
+   "diff": "5x5 setelah kemasukan: throw-in dari belakang end line. 3x3: ambil bola di bawah ring di dalam lapangan lalu clear ke belakang arc, tanpa check-ball.",
+   "examples": [
+    {
+     "body": "A1 mencetak poin. B1 mengambil bola tepat di bawah ring, mendribble keluar sampai kedua kakinya di belakang arc, lalu mengoper ke B2 yang menembak. Sah — tidak perlu check-ball.",
+     "title": "Ambil di bawah ring, keluar arc, baru menyerang",
+     "verdict": "Benar"
+    },
+    {
+     "body": "Saat berusaha clear, B1 mendribble dengan satu kaki di luar area 1 poin lalu mengangkat kaki lainnya dari lantai. Bola sudah clear karena tidak ada kaki yang berada di dalam atau menginjak arc.",
+     "title": "Satu kaki di luar, kaki lain terangkat",
+     "verdict": "Benar"
+    },
+    {
+     "body": "Setelah A1 mencetak poin, B1 mengoper ke B2 yang masih di dalam arc dan B2 langsung menembak masuk. Wasit memanggil 'no-cleared ball' segera saat bola lepas dari tangan B2; poin tidak dihitung dan permainan dilanjutkan check-ball untuk tim A.",
+     "title": "Oper ke rekan di dalam arc lalu menembak (no-cleared ball)",
+     "verdict": "Salah"
+    },
+    {
+     "body": "B1 mengambil bola untuk melanjutkan permainan, A2 di dalam no-charge semi-circle bermain defence bersih atau menghalangi B1 mengambil bola tanpa kontak. Tim A menerima Delay of Game warning; bila tim A sudah pernah menerima warning, A2 dikenai technical foul. Bila A2 menimbulkan kontak foul, yang dipanggil defensive foul biasa — bukan delay of game.",
+     "title": "Defender bermain di no-charge semi-circle",
+     "verdict": "Salah"
+    },
+    {
+     "body": "Setelah kemasukan, tim B tidak segera berusaha mengambil bola. Wasit menghentikan permainan agar tidak terjadi stalling, memberi Delay of Game warning ke tim B, melanjutkan dengan check-ball untuk tim B, dan mengoreksi game clock bila waktu sempat berjalan setelah bola masuk. Pengulangan setelah warning = technical foul.",
+     "title": "Tim kemasukan mengulur waktu mengambil bola",
+     "verdict": "Salah"
+    },
+    {
+     "body": "Setelah kemasukan, B1 mengontrol bola lalu menginjak end line: out-of-bounds violation, check-ball untuk tim A. Bila B1 membuat tiga langkah sebelum mulai mendribble: travelling, check-ball untuk tim A.",
+     "title": "Injak end line atau travelling saat mengambil bola",
+     "verdict": "Salah"
+    },
+    {
+     "body": "Tembakan A1 gagal dan A2 merebut offensive rebound (termasuk setelah free throw terakhir gagal). Tim A boleh langsung mencoba mencetak poin lagi tanpa membawa bola ke belakang arc.",
+     "title": "Offensive rebound tidak perlu clear",
+     "verdict": "Beda situasi"
+    },
+    {
+     "body": "B1 merebut defensive rebound, mencuri bola, atau memblok tembakan lalu tim B menguasai bola di dalam arc: bola wajib dibawa ke belakang arc dulu. Menembak sebelum clear = no-cleared ball, poin tidak dihitung, check-ball lawan.",
+     "title": "Defensive rebound / steal / block wajib clear",
+     "verdict": "Beda situasi"
+    },
+    {
+     "body": "Setelah A1 mencetak poin, B1 mengambil bola di bawah ring dan mendribble keluar dari no-charge semi-circle. Di dalam arc, A2 melakukan steal bersih, lalu mendribble bola ke belakang arc sampai kedua kakinya di belakang garis arc dan menembak. Legal — steal di luar semi-circle diperbolehkan, dan tim A sudah clear sebelum menembak.",
+     "title": "Steal legal di luar semi-circle, lalu clear, lalu menembak",
+     "verdict": "Benar"
+    },
+    {
+     "body": "Situasi sama, tetapi setelah steal bersih di dalam arc A2 langsung lay-up dan bola masuk. Ini pelanggaran no-cleared ball: poin tidak dihitung dan permainan dilanjutkan check-ball untuk tim B. Tim yang steal wajib clear ke belakang arc dulu, sama seperti setelah defensive rebound atau block.",
+     "title": "Steal di dalam arc lalu langsung lay-up tanpa clear",
+     "verdict": "Salah"
+    },
+    {
+     "body": "B1 masih menguasai bola di dalam no-charge semi-circle saat mengambil bola setelah kemasukan. A2 berdiri di luar semi-circle tetapi menjangkau masuk dan menepis bola dari tangan B1 tanpa kontak. Tetap dianggap memainkan bola di area terlarang: Delay of Game warning untuk tim A, atau technical foul bila tim A sudah pernah menerima warning.",
+     "title": "Menjangkau masuk ke semi-circle untuk menepis bola",
+     "verdict": "Salah"
+    },
+    {
+     "body": "B1 mengoper bola keluar untuk clear; A2 mengintersep operan itu dengan kedua kaki di belakang arc, lalu langsung menembak masuk. Legal dan bernilai 2 poin — saat menguasai bola A2 sudah di belakang arc, jadi bola sudah clear. Bila satu kaki A2 masih di dalam atau menginjak arc, ia harus keluar dulu sebelum menembak.",
+     "title": "Intersep operan clear di belakang arc, langsung menembak",
+     "verdict": "Benar"
+    },
+    {
+     "body": "B1 sudah keluar dari semi-circle, lalu A2 merebut bola dengan mendorong/menahan B1 secara ilegal. Ini foul kontak biasa untuk A2 dengan penalti sesuai team foul (Art. 41) — bukan delay of game, karena bola sudah di luar semi-circle dan ada kontak foul.",
+     "title": "Steal dengan kontak ilegal di luar semi-circle",
+     "verdict": "Beda situasi"
+    },
+    {
+     "body": "Free throw terakhir yang diikuti ball possession karena penalti — misalnya technical, unsportsmanlike, disqualifying foul, atau team foul 10+ (2 free throw + possession) — dilanjutkan check-ball di belakang arc, bukan clear ball dari bawah ring.",
+     "title": "Free throw penalti dilanjutkan check-ball",
+     "verdict": "Beda situasi"
+    }
+   ],
+   "format": "3x3",
+   "id": "3x3-art-30-clear-ball",
+   "isNew": false,
+   "keys": [
+    "Kata kunci: clear ball · clearing the ball · poin kemasukan · setelah bola masuk · no-cleared ball · belum clear · Art. 30 · steal · steal ball · mencuri bola · rebut bola · di luar no-charge semi-circle · diluar no-charge · intercept · intersep · steal di luar semi-circle.",
+    "Sudah clear / behind the arc artinya kedua kaki pemain tidak berada di dalam arc dan tidak menginjak garis arc. Satu kaki di luar area 1 poin dan kaki lainnya terangkat dari lantai = bola sudah clear, karena tidak ada kaki di dalam atau menginjak arc.",
+    "Tim yang baru mencetak poin (sekarang bertahan) tidak boleh memainkan atau merebut bola di dalam no-charge semi-circle di bawah ring, dan tidak boleh menghalangi pengambilan bola di area itu.",
+    "Sebelum clear, tim tidak boleh menembak. Tembakan yang dilepas sebelum clear adalah pelanggaran 'no-cleared ball' — dipanggil segera saat bola lepas dari tangan penembak; bila masuk, poin tidak dihitung dan permainan dilanjutkan check-ball untuk lawan.",
+    "Pelanggaran clearing ball dikecualikan dari konsep advantage/disadvantage dalam officiating 3x3 — selalu dipanggil, tidak menunggu ada keuntungan atau kerugian.",
+    "Beda situasi: offensive rebound setelah tembakan atau free throw terakhir gagal boleh langsung menyerang lagi tanpa clear. Sebaliknya defensive rebound, steal, dan block wajib clear ke belakang arc dulu sebelum menembak.",
+    "Beda situasi: dead ball biasa dilanjutkan check-ball di belakang arc di bagian atas lapangan. Free throw terakhir yang diikuti ball possession karena penalti (technical / unsportsmanlike / disqualifying foul atau team foul 10+) juga dilanjutkan check-ball untuk tim penembak free throw — bukan clear dari bawah ring.",
+    "Foul terhadap pemain yang sedang berusaha clear, sebelum ia menembak, tetap dihitung — tim itu berhak clear sampai shot clock berakhir. Tetapi bila tembakan sudah dilepas sebelum clear lalu terjadi foul, poin tidak dihitung, check-ball untuk lawan, dan foul diabaikan kecuali unsportsmanlike atau disqualifying foul."
+   ],
+   "keywords": [
+    "clear ball",
+    "clearing the ball",
+    "poin kemasukan",
+    "setelah bola masuk",
+    "no-cleared ball",
+    "belum clear",
+    "Art. 30",
+    "steal",
+    "steal ball",
+    "mencuri bola",
+    "rebut bola",
+    "di luar no-charge semi-circle",
+    "diluar no-charge",
+    "intercept",
+    "intersep",
+    "steal di luar semi-circle."
+   ],
+   "procedure": [
+    "1. Bola masuk: sahkan poin (1/2 poin atau free throw). Jangan panggil check-ball dan jangan arahkan pemain ke belakang end line.",
+    "2. Pemain tim yang kemasukan segera mengambil bola di dalam lapangan, tepat di bawah ring, dan melanjutkan permainan dari sana.",
+    "3. Ia mendribble sendiri atau mengoper ke rekan sampai bola clear: penerima/pembawa bola berada di belakang arc dengan kedua kaki tidak di dalam dan tidak menginjak garis arc.",
+    "4. Selama pengambilan bola, pemain bertahan tidak boleh bermain defence atau menghalangi di dalam no-charge semi-circle. Defence bersih/menghalangi tanpa kontak di area itu = Delay of Game warning untuk tim bertahan; pengulangan setelah warning = technical foul. Bila terjadi kontak foul, itu defensive foul biasa — bukan delay, dan foulnya tidak diabaikan.",
+    "5. Setelah clear sah, tim baru boleh menembak; shot clock 12 detik berlaku untuk serangan itu.",
+    "6. Wasit mengawasi tiga hal: kecepatan mengambil bola, posisi kedua kaki terhadap arc, dan perilaku defender di no-charge semi-circle. Tembakan sebelum clear langsung dipanggil 'no-cleared ball' saat bola lepas dari tangan."
+   ],
+   "related": [
+    "3x3-art-17",
+    "3x3-art-30",
+    "3x3-art-26-28",
+    "3x3-art-36",
+    "3x3-art-41"
+   ],
+   "searchText": "art. 30 — clear ball clear ball 3x3 setelah poin kemasukan (art. 30) setelah bola masuk — field goal atau free throw terakhir yang tidak diikuti ball possession untuk tim penembak — permainan tidak dilanjutkan dengan check-ball dan tidak ada throw-in dari belakang end line seperti 5x5. pemain tim yang kemasukan poin mengambil bola dari dalam lapangan, tepat di bawah ring, lalu mendribble atau mengopernya ke belakang arc (clear ball / clearing the ball) sebelum timnya boleh mencoba mencetak poin. kata kunci: clear ball · clearing the ball · poin kemasukan · setelah bola masuk · no-cleared ball · belum clear · art. 30 · steal · steal ball · mencuri bola · rebut bola · di luar no-charge semi-circle · diluar no-charge · intercept · intersep · steal di luar semi-circle. sudah clear / behind the arc artinya kedua kaki pemain tidak berada di dalam arc dan tidak menginjak garis arc. satu kaki di luar area 1 poin dan kaki lainnya terangkat dari lantai = bola sudah clear, karena tidak ada kaki di dalam atau menginjak arc. tim yang baru mencetak poin (sekarang bertahan) tidak boleh memainkan atau merebut bola di dalam no-charge semi-circle di bawah ring, dan tidak boleh menghalangi pengambilan bola di area itu. sebelum clear, tim tidak boleh menembak. tembakan yang dilepas sebelum clear adalah pelanggaran 'no-cleared ball' — dipanggil segera saat bola lepas dari tangan penembak; bila masuk, poin tidak dihitung dan permainan dilanjutkan check-ball untuk lawan. pelanggaran clearing ball dikecualikan dari konsep advantage/disadvantage dalam officiating 3x3 — selalu dipanggil, tidak menunggu ada keuntungan atau kerugian. beda situasi: offensive rebound setelah tembakan atau free throw terakhir gagal boleh langsung menyerang lagi tanpa clear. sebaliknya defensive rebound, steal, dan block wajib clear ke belakang arc dulu sebelum menembak. beda situasi: dead ball biasa dilanjutkan check-ball di belakang arc di bagian atas lapangan. free throw terakhir yang diikuti ball possession karena penalti (technical / unsportsmanlike / disqualifying foul atau team foul 10+) juga dilanjutkan check-ball untuk tim penembak free throw — bukan clear dari bawah ring. foul terhadap pemain yang sedang berusaha clear, sebelum ia menembak, tetap dihitung — tim itu berhak clear sampai shot clock berakhir. tetapi bila tembakan sudah dilepas sebelum clear lalu terjadi foul, poin tidak dihitung, check-ball untuk lawan, dan foul diabaikan kecuali unsportsmanlike atau disqualifying foul. permainan",
+   "sections": [
+    {
+     "diagram": "steal-zones",
+     "intro": "Pertanyaan yang sering muncul setelah poin kemasukan: bolehkah tim yang baru mencetak poin merebut (steal) bola dari tim yang sedang membawa bola keluar untuk clear? Jawabannya bergantung pada zona. Larangan hanya berlaku di dalam no-charge semi-circle dan hanya pada momen permainan dilanjutkan setelah field goal atau free throw terakhir masuk. Begitu bola sudah keluar dari semi-circle, defender boleh bertahan penuh dan steal secara legal — tetapi tim yang steal tetap wajib clear dulu sebelum menembak.",
+     "points": [
+      "ZONA 1 — Di dalam no-charge semi-circle (saat resume setelah poin masuk): tim yang baru mencetak poin tidak boleh bertahan, merebut, memainkan, atau menghalangi pengambilan bola di dalam semi-circle. Tanpa kontak = Delay of Game warning; pengulangan setelah warning = technical foul. Bila terjadi kontak foul = defensive foul biasa, bukan delay, dan foulnya tidak diabaikan. Penting: larangan ini BUKAN larangan steal di semi-circle sepanjang permainan — dalam possession hidup biasa, steal di mana pun (termasuk di dalam semi-circle) dinilai dengan aturan foul kontak biasa.",
+      "ZONA 2 — Di dalam arc tetapi di luar semi-circle: begitu bola/pembawa bola sudah keluar dari no-charge semi-circle, defender boleh bertahan penuh dan melakukan steal secara legal walaupun bola masih di dalam arc dan belum clear — termasuk mengintersep operan clear ball setelah bola meninggalkan semi-circle. Sebaliknya, defender yang berdiri di luar tetapi menjangkau masuk untuk memainkan bola yang masih berada di dalam semi-circle tetap dianggap memainkan bola di area terlarang (Delay of Game warning / technical foul bila sudah pernah warning).",
+      "Akibat steal legal di Zona 2: possession berpindah ke tim yang steal, dan tim itu WAJIB clear ball ke belakang arc (dribble atau oper, kedua kaki tidak di dalam dan tidak menginjak garis arc) sebelum boleh menembak, sesuai aturan steal/block Art. 30. Langsung menembak atau lay-up dari dalam arc tanpa clear = pelanggaran no-cleared ball: poin bila masuk tidak dihitung, permainan dilanjutkan check-ball untuk lawan. Ini juga berlaku untuk controlled tap/put-back hasil steal tanpa clear — poinnya dibatalkan.",
+      "ZONA 3 — Di belakang arc: bila steal/intersep terjadi saat pemain yang menguasai bola sudah di belakang arc dengan kedua kaki tidak di dalam dan tidak menginjak garis arc, bola sudah dalam posisi clear sehingga boleh langsung menembak — bernilai 2 poin bila dilepas dari belakang arc. Bila satu kaki masih di dalam atau menginjak arc saat menguasai bola, belum clear: harus keluar dulu sebelum menembak.",
+      "Steal dengan kontak ilegal di luar semi-circle dinilai sebagai foul kontak biasa (personal/unsportsmanlike sesuai tingkatnya, dengan penalti team foul Art. 41), bukan delay of game. Delay of game hanya untuk memainkan/menghalangi bola di dalam semi-circle tanpa kontak pada momen resume setelah poin masuk.",
+      "Shot clock: tim yang steal mendapat periode shot clock 12 detik baru yang berjalan sejak pemainnya menguasai bola hidup (Art. 29) — waktu untuk clear termasuk di dalam 12 detik itu, jadi clear harus dilakukan segera.",
+      "Penilaian wasit: perhatikan (1) posisi bola dan defender terhadap garis no-charge semi-circle, (2) momen bola benar-benar keluar dari semi-circle, (3) posisi kedua kaki terhadap arc saat possession berpindah, dan (4) apakah tembakan dilepas sebelum clear. Pelanggaran clearing ball selalu dipanggil — dikecualikan dari konsep advantage/disadvantage."
+     ],
+     "title": "Steal Ball di Luar No-Charge Semi-Circle"
+    }
+   ],
+   "signal": null,
+   "source": {
+    "label": "FIBA 3x3 — Official Interpretations (PDF, berlaku 1 Januari 2026), Art. 30 Clearing the ball",
+    "url": "https://fiba3x3.basketball/docs/fiba-3x3-basketball-rules-interpretations-yellow-version.pdf"
+   },
+   "summary": "Setelah bola masuk — field goal atau free throw terakhir yang tidak diikuti ball possession untuk tim penembak — permainan TIDAK dilanjutkan dengan check-ball dan TIDAK ada throw-in dari belakang end line seperti 5x5. Pemain tim yang kemasukan poin mengambil bola dari dalam lapangan, tepat di bawah ring, lalu mendribble atau mengopernya ke belakang arc (clear ball / clearing the ball) sebelum timnya boleh mencoba mencetak poin.",
+   "title": "Clear Ball 3x3 Setelah Poin Kemasukan (Art. 30)",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 31",
+   "category": "Violations",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-31",
+   "isNew": false,
+   "keys": [
+    "Sentuhan bola yang sedang turun di atas ring = gol dihitung.",
+    "Menghalangi bola setelah gol untuk menunda restart dapat kena technical."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Beri poin sesuai posisi tembakan."
+   ],
+   "related": [],
+   "searchText": "art. 31 goaltending & interference goaltending/interference mengikuti prinsip 5x5 dengan nilai poin 3x3 (1/2 poin). sentuhan bola yang sedang turun di atas ring = gol dihitung. menghalangi bola setelah gol untuk menunda restart dapat kena technical. violations",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Goaltending/interference mengikuti prinsip 5x5 dengan nilai poin 3x3 (1/2 poin).",
+   "title": "Goaltending & Interference",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 32-33",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-32-33",
+   "isNew": false,
+   "keys": [
+    "PENTING: Interpretations 3x3 1 Jan 2026 masih memakai unsportsmanlike foul — bukan disruptive/flagrant 5x5 2026.",
+    "Tidak ada fouled out karena akumulasi personal foul."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Klasifikasikan foul dengan terminologi 3x3, bukan 5x5 2026."
+   ],
+   "related": [],
+   "searchText": "art. 32-33 fouls & contact principles prinsip kontak, cylinder, verticality, dan screening sama seperti 5x5. jenis foul 3x3: personal, technical, unsportsmanlike, disqualifying, double, fighting. penting: interpretations 3x3 1 jan 2026 masih memakai unsportsmanlike foul — bukan disruptive/flagrant 5x5 2026. tidak ada fouled out karena akumulasi personal foul. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Prinsip kontak, cylinder, verticality, dan screening sama seperti 5x5. Jenis foul 3x3: personal, technical, unsportsmanlike, disqualifying, double, fighting.",
+   "title": "Fouls & Contact Principles",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 34",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-34",
+   "isNew": false,
+   "keys": [
+    "Non-shooting team foul 1–6: check-ball tim yang difoul.",
+    "Shooting di dalam arc: 1 FT; belakang arc gagal: 2 FT; gol sah +1 FT."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Laporkan nomor, lalu penalti sesuai tabel team foul."
+   ],
+   "related": [],
+   "searchText": "art. 34 personal foul — foul personal 3x3 kontak ilegal; penalti tergantung shooting/tidak dan jumlah team foul (art. 41). foul ofensif tidak pernah memberi free throw. non-shooting team foul 1–6: check-ball tim yang difoul. shooting di dalam arc: 1 ft; belakang arc gagal: 2 ft; gol sah +1 ft. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kontak ilegal; penalti tergantung shooting/tidak dan jumlah team foul (Art. 41). Foul ofensif tidak pernah memberi free throw.",
+   "title": "Personal Foul — Foul Personal 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 35",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-35",
+   "isNew": false,
+   "keys": [
+    "Bila salah satu unsportsmanlike, penalti khusus berlaku."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Laporkan kedua nomor, restart check-ball yang berhak."
+   ],
+   "related": [],
+   "searchText": "art. 35 double foul — foul ganda 3x3 dua lawan saling foul bersamaan: dicatat, tidak ada ft, possession sesuai kontrol/aturan dead ball 3x3. bila salah satu unsportsmanlike, penalti khusus berlaku. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Dua lawan saling foul bersamaan: dicatat, tidak ada FT, possession sesuai kontrol/aturan dead ball 3x3.",
+   "title": "Double Foul — Foul Ganda 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 36",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-36",
+   "isNew": false,
+   "keys": [
+    "Kata kunci: sanksi technical foul · technical foul 3x3 · hukuman technical · sanksi unsportsmanlike · unsportman.",
+    "Technical defender: 1 FT, lalu check-ball possession tim offense, shot clock reset 12 detik. Technical offense: 1 FT, possession tetap tim offense, shot clock TIDAK reset. Tidak ada tim menguasai bola: 1 FT, possession tim yang terakhir bertahan, shot clock reset 12 detik.",
+    "Flopping, protes/tidak hormat, delay restart setelah warning, coaching dari luar, bergelantungan di ring dapat menjadi technical.",
+    "Dua technical foul oleh pemain yang sama TIDAK membuat pemain ter-diskualifikasi di 3x3 (contoh interpretasi 36-5); keduanya tetap dihitung team foul.",
+    "Penalti team foul 10+ (2 FT + possession) TIDAK berlaku untuk technical foul — technical selalu 1 FT."
+   ],
+   "keywords": [
+    "sanksi technical foul",
+    "technical foul 3x3",
+    "hukuman technical",
+    "sanksi unsportsmanlike",
+    "unsportman."
+   ],
+   "procedure": [
+    "Sinyal T, 1 FT segera mendahului penalti lain.",
+    "Lalu check-ball untuk tim yang berhak, dengan reset shot clock sesuai siapa yang technical (lihat poin kunci)."
+   ],
+   "related": [],
+   "searchText": "art. 36 technical foul — technical 3x3 technical foul 3x3 selalu dihukum 1 free throw yang dieksekusi segera sebelum penalti foul lain, tanpa mengubah possession. dihitung 1 team foul; tidak ada category 1/2 di 3x3. kata kunci: sanksi technical foul · technical foul 3x3 · hukuman technical · sanksi unsportsmanlike · unsportman. technical defender: 1 ft, lalu check-ball possession tim offense, shot clock reset 12 detik. technical offense: 1 ft, possession tetap tim offense, shot clock tidak reset. tidak ada tim menguasai bola: 1 ft, possession tim yang terakhir bertahan, shot clock reset 12 detik. flopping, protes/tidak hormat, delay restart setelah warning, coaching dari luar, bergelantungan di ring dapat menjadi technical. dua technical foul oleh pemain yang sama tidak membuat pemain ter-diskualifikasi di 3x3 (contoh interpretasi 36-5); keduanya tetap dihitung team foul. penalti team foul 10+ (2 ft + possession) tidak berlaku untuk technical foul — technical selalu 1 ft. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Technical foul 3x3 selalu dihukum 1 free throw yang dieksekusi segera sebelum penalti foul lain, tanpa mengubah possession. Dihitung 1 team foul; tidak ada Category 1/2 di 3x3.",
+   "title": "Technical Foul — Technical 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 37",
+   "category": "Foul",
+   "diagram": null,
+   "diff": "Berbeda dari 5x5 2026 yang mengganti unsportsmanlike menjadi disruptive/flagrant.",
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-37",
+   "isNew": false,
+   "keys": [
+    "Kata kunci: sanksi unsportsmanlike · unsportman · sanksi technical foul · hukuman technical.",
+    "Selalu dihitung 2 team foul. UF pertama pemain: 2 free throw tanpa possession tambahan — dilanjutkan seperti setelah free throw terakhir (FT terakhir masuk: lawan clear ball dari bawah ring; gagal: rebound hidup) — kecuali bila dengan foul itu team foul mencapai 10+, menjadi 2 FT + possession (check-ball).",
+    "Tabel UF pertama menurut total team foul setelah UF dicatat: 1–6 = 2 FT; 7–9 = 2 FT; 10+ = 2 FT + possession. Jadi UF yang membuat team foul mencapai 7–9 tetap 2 FT, mencapai 10+ berubah menjadi 2 FT + possession.",
+    "UF kedua pemain yang sama: 2 FT + possession (check-ball) berapa pun jumlah team foul, dan pemain TER-DISKUALIFIKASI untuk sisa permainan.",
+    "Pemain 3x3 tidak foul-out karena jumlah personal foul; yang membuat ter-diskualifikasi adalah 2 unsportsmanlike atau 1 disqualifying foul."
+   ],
+   "keywords": [
+    "sanksi unsportsmanlike",
+    "unsportman",
+    "sanksi technical foul",
+    "hukuman technical."
+   ],
+   "procedure": [
+    "Laporkan 'unsportsmanlike', catat UF ke berapa pemain itu dan total team foul setelah ditambah 2.",
+    "Tentukan sanksi dari tabel UF; bila UF kedua, keluarkan pemain untuk sisa permainan."
+   ],
+   "related": [],
+   "searchText": "art. 37 unsportsmanlike foul — masih berlaku di 3x3 unsportsmanlike foul 3x3: kontak berlebihan/berbahaya atau foul taktis yang ditentukan. selalu dihitung 2 team foul. kata kunci: sanksi unsportsmanlike · unsportman · sanksi technical foul · hukuman technical. selalu dihitung 2 team foul. uf pertama pemain: 2 free throw tanpa possession tambahan — dilanjutkan seperti setelah free throw terakhir (ft terakhir masuk: lawan clear ball dari bawah ring; gagal: rebound hidup) — kecuali bila dengan foul itu team foul mencapai 10+, menjadi 2 ft + possession (check-ball). tabel uf pertama menurut total team foul setelah uf dicatat: 1–6 = 2 ft; 7–9 = 2 ft; 10+ = 2 ft + possession. jadi uf yang membuat team foul mencapai 7–9 tetap 2 ft, mencapai 10+ berubah menjadi 2 ft + possession. uf kedua pemain yang sama: 2 ft + possession (check-ball) berapa pun jumlah team foul, dan pemain ter-diskualifikasi untuk sisa permainan. pemain 3x3 tidak foul-out karena jumlah personal foul; yang membuat ter-diskualifikasi adalah 2 unsportsmanlike atau 1 disqualifying foul. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Unsportsmanlike foul 3x3: kontak berlebihan/berbahaya atau foul taktis yang ditentukan. Selalu dihitung 2 team foul.",
+   "title": "Unsportsmanlike Foul — Masih Berlaku di 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 38",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-38",
+   "isNew": false,
+   "keys": [
+    "Sanksi: 2 free throw + possession (check-ball), dihitung 2 team foul.",
+    "Pelaku ter-diskualifikasi dari permainan; di kompetisi resmi FIBA 3x3 otomatis ter-diskualifikasi dari event (event grassroots: penyelenggara yang memutuskan).",
+    "Dua unsportsmanlike juga berujung disqualification."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Keluarkan pemain dari area pertandingan, laporkan ke penyelenggara."
+   ],
+   "related": [],
+   "searchText": "art. 38 disqualifying foul — foul diskualifikasi 3x3 kontak/perilaku sangat kasar: pemain didiskualifikasi, lawan mendapat 2 ft + possession; dihitung 2 team foul. sanksi: 2 free throw + possession (check-ball), dihitung 2 team foul. pelaku ter-diskualifikasi dari permainan; di kompetisi resmi fiba 3x3 otomatis ter-diskualifikasi dari event (event grassroots: penyelenggara yang memutuskan). dua unsportsmanlike juga berujung disqualification. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kontak/perilaku sangat kasar: pemain didiskualifikasi, lawan mendapat 2 FT + possession; dihitung 2 team foul.",
+   "title": "Disqualifying Foul — Foul Diskualifikasi 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 39-40",
+   "category": "Foul",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-39-40",
+   "isNew": false,
+   "keys": [
+    "Tidak ada batas 5 personal foul di 3x3.",
+    "Tim dapat melanjutkan dengan pemain tersisa sesuai roster."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Pisahkan, catat nomor, kelola penalti berurutan."
+   ],
+   "related": [],
+   "searchText": "art. 39-40 fighting & disqualification perkelahian berujung disqualification pelaku; pemain dengan 2 unsportsmanlike foul didiskualifikasi untuk sisa pertandingan. tidak ada batas 5 personal foul di 3x3. tim dapat melanjutkan dengan pemain tersisa sesuai roster. foul",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Perkelahian berujung disqualification pelaku; pemain dengan 2 unsportsmanlike foul didiskualifikasi untuk sisa pertandingan.",
+   "title": "Fighting & Disqualification",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 41",
+   "category": "Penalti & Free Throw",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-41",
+   "isNew": false,
+   "keys": [
+    "Personal/technical = 1 team foul; unsportsmanlike/disqualifying = 2 team foul.",
+    "Foul ofensif tidak memberi FT walau team foul 10+ (possession lawan).",
+    "Setelah FT penalti 10+, check-ball untuk tim yang menembak FT."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Selalu cek jumlah team foul di papan sebelum melapor penalti.",
+    "Umumkan 'team foul 7 — dua free throw' / '10 — dua plus possession'."
+   ],
+   "related": [],
+   "searchText": "art. 41 team fouls: penalty — team foul 7–9 dan 10+ team in penalty setelah 6 team foul. team foul 7, 8, 9 selalu 2 free throw. team foul 10 dan seterusnya selalu 2 free throw + possession. aturan ini mengesampingkan penalti shooting/unsportsmanlike, tetapi tidak berlaku untuk technical foul. personal/technical = 1 team foul; unsportsmanlike/disqualifying = 2 team foul. foul ofensif tidak memberi ft walau team foul 10+ (possession lawan). setelah ft penalti 10+, check-ball untuk tim yang menembak ft. penalti & free throw",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Team in penalty setelah 6 team foul. Team foul 7, 8, 9 selalu 2 free throw. Team foul 10 dan seterusnya selalu 2 free throw + possession. Aturan ini mengesampingkan penalti shooting/unsportsmanlike, tetapi tidak berlaku untuk technical foul.",
+   "title": "Team Fouls: Penalty — Team Foul 7–9 dan 10+",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 42-43",
+   "category": "Penalti & Free Throw",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-42-43",
+   "isNew": false,
+   "keys": [
+    "Setelah FT terakhir penalti biasa, bola hidup untuk rebound/clear sesuai hasil.",
+    "Setelah FT technical/unsportsmanlike, possession mengikuti aturan penalti itu."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Kelola posisi pemain sebelum FT."
+   ],
+   "related": [],
+   "searchText": "art. 42-43 special situations & free throws urutan penalti khusus dan prosedur free throw 3x3: penembak di garis ft, pemain lain di belakang arc/luar area sesuai posisi, pelanggaran berakibat pengulangan/possession. setelah ft terakhir penalti biasa, bola hidup untuk rebound/clear sesuai hasil. setelah ft technical/unsportsmanlike, possession mengikuti aturan penalti itu. penalti & free throw",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Urutan penalti khusus dan prosedur free throw 3x3: penembak di garis FT, pemain lain di belakang arc/luar area sesuai posisi, pelanggaran berakibat pengulangan/possession.",
+   "title": "Special Situations & Free Throws",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 44",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-44",
+   "isNew": false,
+   "keys": [
+    "Skor 21 poin yang salah catat harus dikoreksi sebelum hasil disahkan."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Hentikan pada dead ball pertama, crew conference."
+   ],
+   "related": [],
+   "searchText": "art. 44 correctable errors — koreksi kesalahan kesalahan skor, foul, clock, atau ft yang salah dapat dikoreksi dalam batas yang ditentukan sebelum pertandingan berakhir. skor 21 poin yang salah catat harus dikoreksi sebelum hasil disahkan. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Kesalahan skor, foul, clock, atau FT yang salah dapat dikoreksi dalam batas yang ditentukan sebelum pertandingan berakhir.",
+   "title": "Correctable Errors — Koreksi Kesalahan",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Art. 45-50",
+   "category": "Wasit & Table Officials",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-art-45-50",
+   "isNew": false,
+   "keys": [
+    "Wasit mengelola check-ball, clear ball, dan team foul secara aktif.",
+    "Komunikasi crew untuk UF count dan team foul sangat penting."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Pre-game: sepakati pembagian area dan sinyal team foul."
+   ],
+   "related": [],
+   "searchText": "art. 45-50 referees & table officials 3x3 umumnya 2 wasit di lapangan (1 pada level tertentu) plus scorer/timer/shot clock operator; tugas mengikuti prinsip 5x5 disesuaikan format 3x3. wasit mengelola check-ball, clear ball, dan team foul secara aktif. komunikasi crew untuk uf count dan team foul sangat penting. wasit & table officials",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Umumnya 2 wasit di lapangan (1 pada level tertentu) plus scorer/timer/shot clock operator; tugas mengikuti prinsip 5x5 disesuaikan format 3x3.",
+   "title": "Referees & Table Officials 3x3",
+   "version": "3x3 Rules 2026"
+  },
+  {
+   "article": "Appendix",
+   "category": "Appendix/IRS/Challenge",
+   "diagram": null,
+   "diff": null,
+   "examples": [],
+   "format": "3x3",
+   "id": "3x3-appendix",
+   "isNew": false,
+   "keys": [
+    "Challenge hanya situasi tertentu dan keputusan review final.",
+    "Scoresheet mencatat team foul karena menentukan penalti 7–9/10+."
+   ],
+   "keywords": [],
+   "procedure": [
+    "Periksa papan team foul setiap dead ball."
+   ],
+   "related": [],
+   "searchText": "appendix signals, scoresheet & challenge 3x3 sinyal wasit 3x3, pencatatan skor/team foul/uf, dan sistem challenge/video review pada kompetisi resmi mengikuti dokumen fiba 3x3. challenge hanya situasi tertentu dan keputusan review final. scoresheet mencatat team foul karena menentukan penalti 7–9/10+. appendix/irs/challenge",
+   "sections": [],
+   "signal": null,
+   "source": null,
+   "summary": "Sinyal wasit 3x3, pencatatan skor/team foul/UF, dan sistem challenge/video review pada kompetisi resmi mengikuti dokumen FIBA 3x3.",
+   "title": "Signals, Scoresheet & Challenge 3x3",
+   "version": "3x3 Rules 2026"
+  }
+ ],
+ "tables": {
+  "categories": [
+   "Permainan",
+   "Lapangan & Peralatan",
+   "Tim & Pemain",
+   "Waktu & Shot Clock",
+   "Violations",
+   "Foul",
+   "Penalti & Free Throw",
+   "Wasit & Table Officials",
+   "Appendix/IRS/Challenge"
+  ],
+  "checklist": [
+   {
+    "group": "Peralatan Wasit",
+    "key": "seragam",
+    "label": "Seragam wasit, sepatu, peluit cadangan, lanyard"
+   },
+   {
+    "group": "Peralatan Wasit",
+    "key": "kartu",
+    "label": "Kartu lisensi/penugasan dan alat tulis"
+   },
+   {
+    "group": "Peralatan Wasit",
+    "key": "edisi",
+    "label": "Konfirmasi edisi aturan kompetisi (5x5 2026 / 3x3 2026 / adopsi lokal)"
+   },
+   {
+    "group": "Lapangan & Peralatan",
+    "key": "lapangan",
+    "label": "Garis lapangan, ring, net, backboard padding aman"
+   },
+   {
+    "group": "Lapangan & Peralatan",
+    "key": "bola",
+    "label": "Bola pertandingan sesuai format (5x5 size kategori / 3x3 size 6 berat 7)"
+   },
+   {
+    "group": "Lapangan & Peralatan",
+    "key": "clock",
+    "label": "Game clock, shot clock (24/14 atau 12), buzzer berfungsi"
+   },
+   {
+    "group": "Meja & Scoresheet",
+    "key": "scoresheet",
+    "label": "Scoresheet, roster, starting five, kapten terkonfirmasi"
+   },
+   {
+    "group": "Meja & Scoresheet",
+    "key": "marking",
+    "label": "Scorer paham marking DI/FL & technical Cat 1/2 (5x5) atau UF/team foul (3x3)"
+   },
+   {
+    "group": "Meja & Scoresheet",
+    "key": "arrow",
+    "label": "Possession arrow / papan team foul & bonus siap"
+   },
+   {
+    "group": "Komunikasi Crew",
+    "key": "crew",
+    "label": "Pre-game conference: pembagian area, sinyal baru 2026, IRS/challenge"
+   },
+   {
+    "group": "Komunikasi Crew",
+    "key": "meja",
+    "label": "Sepakati sinyal dengan scorer, timer, shot clock operator"
+   },
+   {
+    "group": "Komunikasi Crew",
+    "key": "pelatih",
+    "label": "Sapa kedua pelatih/kapten, tegaskan area bangku & komunikasi"
+   },
+   {
+    "group": "Keselamatan",
+    "key": "cedera",
+    "label": "Petugas medis/es dan jalur evakuasi diketahui"
+   },
+   {
+    "group": "Keselamatan",
+    "key": "keamanan",
+    "label": "Keamanan venue dan area bangku penonton aman"
+   }
+  ],
+  "comparison": [
+   {
+    "aspect": "Pemain",
+    "five": "5 di lapangan, roster maks 12",
+    "three": "3 di lapangan + 1 cadangan"
+   },
+   {
+    "aspect": "Lapangan",
+    "five": "28 × 15 m, dua ring",
+    "three": "15 × 11 m, satu ring"
+   },
+   {
+    "aspect": "Bola",
+    "five": "Size 7 (putra) / 6 (putri)",
+    "three": "Size 6, berat size 7"
+   },
+   {
+    "aspect": "Durasi",
+    "five": "4 × 10 menit",
+    "three": "1 × 10 menit atau 21 poin"
+   },
+   {
+    "aspect": "Shot clock",
+    "five": "24 detik (reset 14)",
+    "three": "12 detik"
+   },
+   {
+    "aspect": "Nilai skor",
+    "five": "2 / 3 poin, FT 1",
+    "three": "1 di dalam arc / 2 di belakang arc, FT 1"
+   },
+   {
+    "aspect": "Time-out",
+    "five": "2 + 3 (+1/extra period), 1 menit",
+    "three": "1 × 30 detik per tim"
+   },
+   {
+    "aspect": "Batas foul pemain",
+    "five": "5 foul keluar; GD kombinasi Cat 1/flagrant",
+    "three": "Tidak ada fouled out; 2 UF = disqualified"
+   },
+   {
+    "aspect": "Bonus / penalti tim",
+    "five": "Team foul ke-5/quarter → 2 FT",
+    "three": "Team foul 7–9 → 2 FT; 10+ → 2 FT + possession"
+   },
+   {
+    "aspect": "Mulai & possession",
+    "five": "Jump ball, alternating possession, throw-in",
+    "three": "Coin toss, check-ball di belakang arc, clear ball"
+   },
+   {
+    "aspect": "Setelah poin kemasukan",
+    "five": "Throw-in dari belakang end line",
+    "three": "Ambil bola di bawah ring lalu clear ball ke belakang arc — tanpa check-ball (Art. 30)"
+   },
+   {
+    "aspect": "Overtime",
+    "five": "Extra period 5 menit",
+    "three": "Pertama mencetak 2 poin menang"
+   },
+   {
+    "aspect": "Istilah foul keras",
+    "five": "Disruptive / Flagrant (2026)",
+    "three": "Unsportsmanlike (masih berlaku 2026)"
+   },
+   {
+    "aspect": "Sanksi technical foul",
+    "five": "Cat 1 & 2: 1 FT segera, possession tim yang berhak; Cat 1 menghitung ke disqualification, Cat 2 tidak",
+    "three": "Selalu 1 FT segera, possession tidak berubah; 2 technical tidak mendiskualifikasi"
+   },
+   {
+    "aspect": "Sanksi unsportsmanlike / penggantinya",
+    "five": "Disruptive & flagrant: FT sesuai situasi + throw-in frontcourt; flagrant menghitung ke disqualification, disruptive tidak",
+    "three": "UF ke-1: 2 FT (10+ team foul: + possession); UF ke-2: 2 FT + possession + disqualified; selalu 2 team foul"
+   }
+  ],
+  "new2026": [
+   {
+    "body": "Sejak 1 Oktober 2026, 5x5 memakai disruptive foul (Art. 37, tidak menghitung ke disqualification) dan flagrant foul (Art. 38, menghitung). Penalti keduanya: free throw sesuai situasi + throw-in frontcourt. Marking scoresheet: DI dan FL.",
+    "title": "Unsportsmanlike foul dihapus di 5x5"
+   },
+   {
+    "body": "Category 1 = perilaku serius, menghitung ke game disqualification. Category 2 = administratif/delay, tidak menghitung. Keduanya 1 free throw dan dihitung foul pemain + team foul.",
+    "title": "Technical foul Category 1 vs 2 (Art. 36)"
+   },
+   {
+    "body": "Pemain keluar untuk sisa pertandingan bila: 2× Category 1 technical, 2× flagrant, atau 1 Category 1 + 1 flagrant. Disruptive dan Category 2 tidak pernah memicunya.",
+    "title": "Kombinasi game disqualification"
+   },
+   {
+    "body": "Kriteria jump shot vs continuous drive diperjelas untuk menentukan kapan gerakan menembak dimulai — berpengaruh langsung pada jumlah free throw.",
+    "title": "Act of shooting (Art. 15)"
+   },
+   {
+    "body": "Klarifikasi kehilangan kontrol bola/fumble vs dribble berakhir, untuk menilai double dribble secara konsisten.",
+    "title": "Dribbling (Art. 24)"
+   },
+   {
+    "body": "Appendix A sinyal baru, Appendix B marking DI/FL, Appendix F IRS & Head Coach's Challenge, serta perubahan Art. 1, 2, 4, Appendix D.",
+    "title": "Sinyal, scoresheet, IRS & Challenge"
+   },
+   {
+    "body": "FIBA 3x3 Interpretations berlaku 1 Januari 2026 masih memakai unsportsmanlike foul dan technical foul tanpa kategori. Jangan membawa istilah disruptive/flagrant ke pertandingan 3x3.",
+    "title": "3x3 tidak ikut berubah istilahnya"
+   },
+   {
+    "body": "Tanggal adopsi federasi/kompetisi lokal (mis. PERBASI atau liga setempat) bisa berbeda. Pastikan edisi yang dipakai kompetisi Anda sebelum pertandingan — sebagian kompetisi dapat masih memakai edisi sebelumnya.",
+    "title": "Cek adopsi kompetisi lokal"
+   }
+  ],
+  "sanctionNotes": [
+   {
+    "body": "Di 5x5 edisi 2026 (berlaku 1 Oktober 2026) istilah unsportsmanlike foul sudah tidak ada, diganti disruptive foul (Art. 37) dan flagrant foul (Art. 38). Di 3x3 istilah unsportsmanlike foul (Art. 37) masih berlaku. Tabel sanksi hanya memakai sanksi resmi FIBA, bukan adaptasi kompetisi lokal.",
+    "title": "Soal istilah — jangan tertukar"
+   },
+   {
+    "body": "Untuk wasit yang kompetisinya belum mengadopsi edisi 2026: unsportsmanlike foul lama sanksinya 2 free throw (bila shooting: gol masuk + 1 FT, gagal 2 atau 3 FT sesuai area tembakan) dilanjutkan throw-in frontcourt, dihitung team foul, dan 2 unsportsmanlike atau 1 unsportsmanlike + 1 technical membuat pemain ter-diskualifikasi (game disqualification). Begitu kompetisi mengadopsi edisi 2026, pakai disruptive/flagrant dan technical Category 1/2 di tabel sanksi.",
+    "title": "5x5 edisi lama (sebelum 1 Okt 2026)"
+   },
+   {
+    "body": "5x5: disqualifying foul adalah kategori tersendiri yang lebih berat dari flagrant — pelaku langsung meninggalkan permainan; jangan dicampur dengan flagrant. 3x3 (Art. 38): 2 free throw + possession, dihitung 2 team foul, pelaku ter-diskualifikasi dari permainan dan di kompetisi resmi FIBA 3x3 otomatis ter-diskualifikasi dari event.",
+    "title": "Pembeda: disqualifying foul"
+   }
+  ],
+  "sanctionRows": [
+   {
+    "aspect": "Nama kategori yang berlaku",
+    "five": [
+     "Technical foul Art. 36: Category 1 (perilaku serius) & Category 2 (delay/administratif).",
+     "Unsportsmanlike foul SUDAH TIDAK ADA sejak 1 Okt 2026 — diganti disruptive foul Art. 37 dan flagrant foul Art. 38."
+    ],
+    "three": [
+     "Technical foul Art. 36: satu jenis, tanpa Category 1/2.",
+     "Unsportsmanlike foul Art. 37 MASIH berlaku. Tidak ada istilah disruptive/flagrant di 3x3."
+    ]
+   },
+   {
+    "aspect": "Contoh pelanggaran",
+    "five": [
+     "Cat 1: tidak hormat ke wasit/table/lawan, baiting/taunting/provoking (termasuk kontak ringan yang belum flagrant/disqualifying), tangan dekat mata lawan, ayunan siku berlebihan tanpa kontak, faking/flopping.",
+     "Cat 2: menyentuh bola setelah masuk / menghalangi throw-in atau FT, terlambat masuk lapangan, hanging on ring, defensive goaltending pada FT terakhir.",
+     "Disruptive: menghentikan transisi/fast break tanpa usaha sah memainkan bola, menghentikan clock akhir kuarter/overtime, kontak dari belakang/samping pada pemain menuju ring tanpa defender di antaranya.",
+     "Flagrant: bukan legitimate basketball play, reckless/violent/dangerous, kontak keras berlebihan."
+    ],
+    "three": [
+     "Technical: tidak hormat/protes, flopping, delay restart setelah warning, coaching dari luar, hanging on ring, perilaku tidak sportif tanpa kontak foul biasa.",
+     "Unsportsmanlike: kontak berlebihan/berbahaya atau foul taktis yang ditentukan aturan 3x3 — dinilai dari sifat dan berat kontaknya."
+    ]
+   },
+   {
+    "aspect": "Jumlah free throw",
+    "five": [
+     "Technical Cat 1 & Cat 2: sama-sama 1 free throw untuk lawan.",
+     "Disruptive & flagrant: tidak shooting = 2 FT; shooting gol masuk = gol dihitung + 1 FT; shooting gagal = 2 atau 3 FT sesuai area tembakan."
+    ],
+    "three": [
+     "Technical: selalu 1 free throw — penalti team foul 10+ tidak berlaku untuk technical.",
+     "Unsportsmanlike: 2 free throw (UF ke-1 maupun ke-2); yang berubah menurut team foul/UF ke berapa adalah possession tambahannya."
+    ]
+   },
+   {
+    "aspect": "Possession setelah FT",
+    "five": [
+     "Technical: possession kembali ke tim yang menguasai/berhak atas bola saat technical terjadi, dari tempat permainan terhenti. Tidak ada yang menguasai/berhak = jump ball situation. Setelah gol/FT terakhir sah = throw-in dari belakang end line. Sebelum kuarter pertama = jump ball pembuka di centre circle.",
+     "Disruptive & flagrant: throw-in dari throw-in line frontcourt tim yang difoul (seberang meja scorer), shot clock 14 detik."
+    ],
+    "three": [
+     "Technical: possession tidak berubah — check-ball untuk tim yang menguasai/berhak. Technical defender: possession offense, shot clock reset 12 detik. Technical offense: possession tetap offense, shot clock tidak reset. Tidak ada yang menguasai: possession tim terakhir bertahan, reset 12 detik.",
+     "UF ke-1: tanpa possession tambahan (lanjut seperti setelah FT terakhir: masuk = lawan clear dari bawah ring, gagal = rebound hidup), kecuali team foul mencapai 10+ menjadi check-ball. UF ke-2: selalu check-ball possession tim yang difoul."
+    ]
+   },
+   {
+    "aspect": "Hitungan team foul",
+    "five": [
+     "Technical pemain: 1 team foul (+ foul pemain, termasuk batas 5 foul). Technical bangku: dibebankan ke head coach, TIDAK dihitung team foul.",
+     "Disruptive & flagrant: masing-masing 1 team foul (+ foul pemain)."
+    ],
+    "three": [
+     "Technical: 1 team foul.",
+     "Unsportsmanlike: selalu 2 team foul — inilah yang bisa mendorong total melewati ambang 7 dan 10."
+    ]
+   },
+   {
+    "aspect": "Hitungan ke disqualification",
+    "five": [
+     "Menghitung: Category 1 technical dan flagrant. Tidak menghitung: Category 2 dan disruptive (tetapi semua tetap menghitung ke batas 5 foul pemain).",
+     "Game disqualification: 2× Cat 1, 2× flagrant, atau 1 Cat 1 + 1 flagrant. Hanya foul terakhir dipenalti, tanpa penalti tambahan.",
+     "Head coach: keluar oleh 2 technical C, atau 3 technical Category 1 bangku (semuanya B/BD, atau salah satunya C)."
+    ],
+    "three": [
+     "2 technical oleh pemain yang sama TIDAK mendiskualifikasi (interpretasi 36-5).",
+     "UF ke-2 pemain yang sama = ter-diskualifikasi sisa permainan. 1 disqualifying foul juga langsung keluar.",
+     "Tidak ada foul-out karena jumlah personal foul di 3x3."
+    ]
+   },
+   {
+    "aspect": "Marking scoresheet",
+    "five": [
+     "T untuk technical pemain: Category 1 dilingkari (menghitung ke disqualification), Category 2 tidak dilingkari. C = head coach pribadi, B = bangku, BD = anggota delegasi pendamping.",
+     "DI = disruptive (tanpa lingkaran), FL = flagrant (dilingkari). Jumlah FT (1/2/3) ditulis di samping huruf. GD = game disqualification.",
+     "Prinsip Appendix B 2026: foul yang menghitung ke disqualification ditandai lingkaran."
+    ],
+    "three": [
+     "Catat technical dan unsportsmanlike beserta hitungan team foul-nya (UF = 2) dan UF ke berapa pemain itu — papan team foul menentukan sanksi 7–9 dan 10+."
+    ]
+   },
+   {
+    "aspect": "Urutan eksekusi penalti",
+    "five": [
+     "Technical: 1 FT dieksekusi SEGERA, mendahului penalti foul lain, lalu restart sesuai hak possession saat technical terjadi.",
+     "Disruptive/flagrant: FT dulu, lalu throw-in frontcourt. Bila beberapa foul dalam satu periode clock berhenti, urutan special situations Art. 42 berlaku."
+    ],
+    "three": [
+     "Technical: 1 FT selalu dieksekusi segera sebelum penalti foul lain, lalu possession seperti semula.",
+     "Unsportsmanlike: 2 FT, lalu check-ball bila UF ke-2 atau team foul 10+; selain itu lanjut seperti setelah FT terakhir."
+    ]
+   }
+  ],
+  "section": "tables",
+  "uf3x3": {
+   "columns": [
+    "Team foul 1–6",
+    "Team foul 7–9",
+    "Team foul 10+"
+   ],
+   "note": "Kolom adalah total team foul tim pelaku setelah UF dicatat (UF selalu dihitung 2 team foul). UF ke-1 tanpa possession tambahan dilanjutkan seperti setelah free throw terakhir: FT terakhir masuk, lawan clear ball dari bawah ring; FT terakhir gagal, rebound hidup. UF ke-2 selalu 2 FT + check-ball possession dan pemain keluar untuk sisa permainan, berapa pun team foul-nya.",
+   "rows": [
+    {
+     "cells": [
+      "2 free throw",
+      "2 free throw",
+      "2 free throw + possession"
+     ],
+     "label": "UF ke-1 pemain"
+    },
+    {
+     "cells": [
+      "2 free throw + possession",
+      "2 free throw + possession",
+      "2 free throw + possession"
+     ],
+     "label": "UF ke-2 pemain yang sama"
+    }
+   ]
+  }
+ }
+}
