@@ -1,11 +1,11 @@
 {
-  "dataVersion": 1,
-  "dataVersionLabel": "Data 2026 v1",
+  "dataVersion": 2,
+  "dataVersionLabel": "Data 2026 v2 — Pendalaman Interpretasi, Sinyal, Scoresheet, IRS & Mekanik",
   "edition5x5": "FIBA Official Basketball Rules 2026 v1.1 — Berlaku 1 Oktober 2026 — Official Interpretations 2026 v1.0",
   "edition3x3": "FIBA 3x3 Basketball Rules — full version — Diperbarui 12 Desember 2025 — Official Interpretations berlaku 1 Januari 2026",
   "releasedAt": "2026-12-23",
   "dataUrl": "data.json",
-  "sha256": "096d34e5858e16c240d6d2b79967f7ed022a3315cc95613b758b736ea8c95e93",
-  "sizeBytes": 167575,
+  "sha256": "4680b5a37fc2dd390f34d571a8c4e4a3184878e78886fb1d7761d3e6b896f92a",
+  "sizeBytes": 338801,
   "minAppVersionCode": 2
 }
