@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K3 REFF — Dashboard Admin Pengguna</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f5f5}
+  header{padding:20px 16px 8px;max-width:1100px;margin:auto}
+  h1{margin:0;font-size:26px} h1 .gold{color:#e8c554}
+  .sub{color:#a3a3a3;margin:4px 0 0}
+  main{max-width:1100px;margin:auto;padding:16px}
+  .card{background:#171717;border:1px solid #2a2a2a;border-radius:14px;padding:18px;margin-bottom:16px}
+  label{display:block;font-size:13px;color:#a3a3a3;margin:12px 0 5px}
+  input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#0f0f0f;color:#fff;font-size:16px}
+  button{padding:11px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer;font-size:15px}
+  .primary{background:#e8c554;color:#111;width:100%;margin-top:16px}
+  .ghost{background:#262626;color:#eee}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .row>*{flex:1}
+  .counts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .count{flex:1;min-width:110px;background:#171717;border:1px solid #2a2a2a;border-radius:12px;padding:12px;text-align:center}
+  .count b{display:block;font-size:24px}
+  .count span{color:#a3a3a3;font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #262626;vertical-align:top}
+  th{color:#a3a3a3;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+  .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700}
+  .pending{background:#713f12;color:#fde68a}.approved{background:#14532d;color:#bbf7d0}
+  .rejected{background:#7f1d1d;color:#fecaca}.disabled{background:#404040;color:#d4d4d4}
+  .act{display:flex;gap:6px;flex-wrap:wrap}
+  .act button{padding:8px 12px;font-size:13.5px}
+  .ok{background:#16a34a;color:#fff}.no{background:#b91c1c;color:#fff}.warn{background:#d97706;color:#fff}
+  .msg{padding:12px 14px;border-radius:10px;margin-bottom:14px;background:#3b2f0b;color:#fde68a}
+  .muted{color:#a3a3a3;font-size:13.5px}
+  a{color:#e8c554}
+  @media(max-width:760px){table,thead,tbody,tr,th,td{display:block}thead{display:none}
+    tr{border:1px solid #2a2a2a;border-radius:12px;margin-bottom:12px;padding:8px}
+    td{border:0;padding:6px 8px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏀 <span class="gold">K3 REFF</span> — Dashboard Admin</h1>
+  <p class="sub">Database pengguna aplikasi: setujui, tolak, atau nonaktifkan pendaftar.</p>
+</header>
+<main id="app"></main>
+<script>
+"use strict";
+/* Isi dua nilai ini setelah proyek Supabase dibuat, atau tempel lewat
+   formulir "Pengaturan koneksi" (tersimpan di browser ini saja).
+   Anon key aman dibagikan; keamanan dijaga RLS + login admin. */
+var SUPABASE_URL = "https://qeecadllvyfcnsmbmzya.supabase.co";
+var SUPABASE_ANON_KEY = "sb_publishable_TPd-1IAYrE-4CAWnN23xkw_ZKqUIlhs";
+
+var app = document.getElementById("app");
+var session = null;
+try { session = JSON.parse(localStorage.getItem("k3reff.admin.session") || "null"); } catch (e) {}
+var profiles = [];
+var filterStatus = "pending";
+var search = "";
+
+function cfg() {
+  return {
+    url: (SUPABASE_URL || localStorage.getItem("k3reff.admin.url") || "").replace(/\/+$/, ""),
+    key: SUPABASE_ANON_KEY || localStorage.getItem("k3reff.admin.key") || ""
+  };
+}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function api(path, options) {
+  var c = cfg();
+  var headers = { "apikey": c.key, "Content-Type": "application/json", "Prefer": "return=representation" };
+  if (session) headers["Authorization"] = "Bearer " + session.access_token;
+  return fetch(c.url + path, {
+    method: (options && options.method) || "GET",
+    headers: headers,
+    body: options && options.body ? JSON.stringify(options.body) : undefined
+  }).then(function (res) {
+    return res.text().then(function (text) {
+      var data = null; try { data = text ? JSON.parse(text) : null; } catch (e) {}
+      if (!res.ok) throw new Error((data && (data.msg || data.message || data.error_description)) || ("Server " + res.status));
+      return data;
+    });
+  });
+}
+function fmtDate(iso) {
+  if (!iso) return "-";
+  try { return new Date(iso).toLocaleString("id-ID", {day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}); }
+  catch (e) { return iso; }
+}
+function renderSetup(message) {
+  var c = cfg();
+  app.innerHTML =
+    (message ? '<div class="msg">' + esc(message) + "</div>" : "") +
+    '<section class="card"><h2>Pengaturan koneksi database</h2>' +
+    '<p class="muted">Tempel Project URL dan kunci <b>anon public</b> dari Supabase ' +
+    '(Settings → API). Jangan pernah memakai kunci service_role di halaman ini.</p>' +
+    '<label>Project URL</label><input id="cfg-url" placeholder="https://abcdefgh.supabase.co" value="' + esc(c.url) + '">' +
+    '<label>Anon public key</label><input id="cfg-key" placeholder="eyJ..." value="' + esc(c.key) + '">' +
+    '<button class="primary" id="cfg-save">Simpan &amp; lanjut</button></section>';
+  document.getElementById("cfg-save").onclick = function () {
+    localStorage.setItem("k3reff.admin.url", document.getElementById("cfg-url").value.trim());
+    localStorage.setItem("k3reff.admin.key", document.getElementById("cfg-key").value.trim());
+    renderLogin();
+  };
+}
+function renderLogin(message) {
+  if (!cfg().url || !cfg().key) return renderSetup(message);
+  app.innerHTML =
+    (message ? '<div class="msg">' + esc(message) + "</div>" : "") +
+    '<section class="card" style="max-width:460px;margin:auto"><h2>Masuk sebagai admin</h2>' +
+    '<label>Email admin</label><input id="login-email" type="email" autocomplete="email">' +
+    '<label>Password</label><input id="login-pass" type="password" autocomplete="current-password">' +
+    '<button class="primary" id="login-btn">Masuk</button>' +
+    '<p class="muted" style="margin-top:14px">Hanya akun yang ditandai admin di database yang bisa membuka dashboard ini. ' +
+    '<a href="#" id="cfg-again">Ubah pengaturan koneksi</a></p></section>';
+  document.getElementById("cfg-again").onclick = function (e) { e.preventDefault(); renderSetup(); };
+  document.getElementById("login-btn").onclick = function () {
+    var btn = this; btn.disabled = true; btn.textContent = "Masuk…";
+    api("/auth/v1/token?grant_type=password", { method: "POST", body: {
+      email: document.getElementById("login-email").value.trim(),
+      password: document.getElementById("login-pass").value
+    }}).then(function (data) {
+      session = data;
+      return api("/rest/v1/profiles?id=eq." + data.user.id + "&select=is_admin,full_name");
+    }).then(function (rows) {
+      if (!rows.length || !rows[0].is_admin) {
+        session = null;
+        throw new Error("Akun ini bukan admin. Tandai is_admin=true di database dulu (lihat panduan).");
+      }
+      localStorage.setItem("k3reff.admin.session", JSON.stringify(session));
+      loadProfiles();
+    }).catch(function (e) { renderLogin("Gagal masuk: " + e.message); });
+  };
+}
+function loadProfiles() {
+  api("/rest/v1/profiles?select=*&order=created_at.desc").then(function (rows) {
+    profiles = rows || [];
+    renderDashboard();
+  }).catch(function (e) {
+    if (/jwt|token|401/i.test(e.message)) { session = null; localStorage.removeItem("k3reff.admin.session"); renderLogin("Sesi berakhir, masuk lagi."); }
+    else renderLogin("Gagal memuat data: " + e.message);
+  });
+}
+function setStatus(id, status) {
+  var body = { status: status };
+  if (status === "approved") body.approved_at = new Date().toISOString();
+  api("/rest/v1/profiles?id=eq." + id, { method: "PATCH", body: body })
+    .then(loadProfiles)
+    .catch(function (e) { alert("Gagal: " + e.message); });
+}
+function exportCsv() {
+  var head = ["nama","email","whatsapp","kota","status","admin","daftar","disetujui","login_terakhir"];
+  var lines = [head.join(",")].concat(profiles.map(function (p) {
+    return [p.full_name,p.email,p.whatsapp,p.city,p.status,p.is_admin,p.created_at,p.approved_at||"",p.last_login_at||""]
+      .map(function (v) { return '"' + String(v==null?"":v).replace(/"/g,'""') + '"'; }).join(",");
+  }));
+  var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "pengguna-k3-reff.csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+function renderDashboard() {
+  var counts = { pending:0, approved:0, rejected:0, disabled:0 };
+  profiles.forEach(function (p) { if (counts[p.status] != null) counts[p.status]++; });
+  var rows = profiles.filter(function (p) {
+    if (filterStatus !== "all" && p.status !== filterStatus) return false;
+    var q = search.trim().toLowerCase();
+    if (!q) return true;
+    return (p.full_name + " " + p.email + " " + p.whatsapp + " " + p.city).toLowerCase().indexOf(q) >= 0;
+  });
+  app.innerHTML =
+    '<div class="counts">' +
+    [["pending","Menunggu"],["approved","Disetujui"],["rejected","Ditolak"],["disabled","Nonaktif"]]
+      .map(function (x) { return '<div class="count"><b>' + counts[x[0]] + "</b><span>" + x[1] + "</span></div>"; }).join("") +
+    "</div>" +
+    '<section class="card"><div class="row">' +
+    '<div><label>Status</label><select id="f-status">' +
+    [["pending","Menunggu persetujuan"],["approved","Disetujui"],["rejected","Ditolak"],["disabled","Nonaktif"],["all","Semua"]]
+      .map(function (x) { return '<option value="' + x[0] + '"' + (filterStatus===x[0]?" selected":"") + ">" + x[1] + "</option>"; }).join("") +
+    "</select></div>" +
+    '<div><label>Cari nama/email/WA/kota</label><input id="f-search" value="' + esc(search) + '" placeholder="Ketik untuk mencari…"></div>' +
+    '</div><div class="row" style="margin-top:14px">' +
+    '<button class="ghost" id="btn-refresh">Muat ulang</button>' +
+    '<button class="ghost" id="btn-csv">Unduh CSV</button>' +
+    '<button class="ghost" id="btn-logout">Keluar</button></div></section>' +
+    '<section class="card">' +
+    (rows.length
+      ? "<table><thead><tr><th>Pengguna</th><th>Kontak</th><th>Status</th><th>Daftar</th><th>Login terakhir</th><th>Tindakan</th></tr></thead><tbody>" +
+        rows.map(function (p) {
+          var wa = String(p.whatsapp || "").replace(/[^0-9]/g, "");
+          if (wa.indexOf("0") === 0) wa = "62" + wa.slice(1);
+          var actions = "";
+          if (p.status !== "approved") actions += '<button class="ok" data-act="approved" data-id="' + p.id + '">Setujui</button>';
+          if (p.status === "pending") actions += '<button class="no" data-act="rejected" data-id="' + p.id + '">Tolak</button>';
+          if (p.status === "approved" && !p.is_admin) actions += '<button class="warn" data-act="disabled" data-id="' + p.id + '">Nonaktifkan</button>';
+          return "<tr><td><b>" + esc(p.full_name || "-") + "</b>" + (p.is_admin ? ' <span class="badge approved">ADMIN</span>' : "") +
+            '<br><span class="muted">' + esc(p.city || "") + "</span></td>" +
+            "<td>" + esc(p.email) + "<br>" +
+            (wa ? '<a href="https://wa.me/' + wa + '" target="_blank" rel="noopener">' + esc(p.whatsapp) + "</a>" : esc(p.whatsapp || "-")) + "</td>" +
+            '<td><span class="badge ' + p.status + '">' + p.status + "</span></td>" +
+            "<td>" + fmtDate(p.created_at) + "</td><td>" + fmtDate(p.last_login_at) + "</td>" +
+            '<td><div class="act">' + actions + "</div></td></tr>";
+        }).join("") + "</tbody></table>"
+      : '<p class="muted">Tidak ada pengguna pada filter ini.</p>') +
+    "</section>" +
+    '<p class="muted">Password pengguna tidak tersimpan di database ini (hanya hash di Supabase Auth) dan tidak bisa dilihat siapa pun.</p>';
+  document.getElementById("f-status").onchange = function () { filterStatus = this.value; renderDashboard(); };
+  document.getElementById("f-search").oninput = function () {
+    search = this.value;
+    var pos = this.selectionStart;
+    renderDashboard();
+    var el = document.getElementById("f-search");
+    el.focus(); el.setSelectionRange(pos, pos);
+  };
+  document.getElementById("btn-refresh").onclick = loadProfiles;
+  document.getElementById("btn-csv").onclick = exportCsv;
+  document.getElementById("btn-logout").onclick = function () {
+    session = null; localStorage.removeItem("k3reff.admin.session"); renderLogin();
+  };
+  app.querySelectorAll("[data-act]").forEach(function (btn) {
+    btn.onclick = function () {
+      var label = { approved: "menyetujui", rejected: "menolak", disabled: "menonaktifkan" }[btn.dataset.act];
+      if (confirm("Yakin " + label + " pengguna ini?")) setStatus(btn.dataset.id, btn.dataset.act);
+    };
+  });
+}
+if (session && cfg().url) loadProfiles(); else renderLogin();
+</script>
+</body>
+</html>
